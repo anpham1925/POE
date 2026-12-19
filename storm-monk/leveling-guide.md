@@ -89,6 +89,28 @@ Quest rewards give extra points, so you reach these counts faster than your char
 Points 104–130 only path to jewel sockets (nodes like Prospero's Pact and Clever Construction add nothing on their own).
 Skip that stretch until you have jewels, and spend those ~26 points on Life/ES or damage instead.
 
+## Jewels (endgame)
+
+The build has 4 jewel sockets. PoB tested every mod that can roll on a Ruby, Emerald or Sapphire, plus all 15 unique jewels,
+in every socket. The best in all 4 sockets is the same rare **Emerald**:
+
+| Mod | Roll range in 1.0 | Value in the PoB code |
+|---|---|---|
+| % increased Critical Damage Bonus | 12–18 | 15 |
+| % increased Attack Speed | 2–4 | 3 |
+| % increased Damage with Quarterstaves | 9–12 | 11 |
+| % increased Attack Damage | 8–12 | 10 |
+
+Four of them add about **+29% spin and +28% slam damage**. Each one is worth ~5%, more than the guide's Heart of the Well (~4.7%).
+Any Emerald with 2–3 of these mods is a good jewel; Critical Damage Bonus and Attack Speed matter most.
+Megalomaniac (used by the guide) has random notables, so PoB can't rate it until you have a specific one.
+
+## Attribute requirements
+
+At gem level 20, Herald of Thunder needs 157 Dexterity, which this build can't reach without breaking its Intelligence.
+The PoB code runs **Herald of Thunder at gem level 16** (needs 116 Dexterity) and sets 3 more attribute nodes to Dexterity
+and 1 to Strength. Final: Strength 54/50, Dexterity 123/116, Intelligence 158/157.
+
 ## Gear priorities
 
 | Mod | Spin | Slam |
