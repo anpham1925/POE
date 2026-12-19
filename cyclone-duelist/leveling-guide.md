@@ -54,9 +54,66 @@ Cyclone's supports were picked by a search over every obtainable compatible supp
 first guess (Close Combat I, Magnified Area I, Elemental Armament I) and raised Cyclone damage by 61%.
 Immolate fits the idea: Flamewalker's ground already ignites enemies.
 
-**Unlock levels (poe2db):** Shiversting needs level 5. Cyclone needs 22. Combat Frenzy needs 26 and 48 Dex.
-Gladiator's Prowess and Blade Conduit need 31. Birth of Fury needs 33 and 45 Str.
-So the full loop comes online around level 33. Before that, spin with Arctic Cyclone from Shiversting.
+## Leveling plan (levels 1–40)
+
+Requirements below are from poe2db (1.0). A gem's tier sets the character level it needs:
+tier 1 → level 1, 3 → 6, 4 → 10, 5 → 14, 7 → 22, 8 → 26, 9 → 31.
+Damage numbers come from Path of Building with the tree grown point by point, Shiversting as the only
+gear, and no resistances. Treat them as a comparison between skills, not as what you will see in game.
+
+### Unlocks at a glance
+
+| Level | Get |
+|---|---|
+| 1 | **Charged Slash** (tier 1), any sword. Supports: Elemental Armament I, Magnified Area I (tier 1) |
+| 5 | **Shiversting**: Arctic Cyclone (costs no mana) |
+| 6 | **Immolate**, **Deliberation** supports (tier 3) |
+| 10 | **Hit and Run** support (tier 4) |
+| 22 | **Cyclone** (tier 7), which becomes the main skill |
+| 26 | **Combat Frenzy** (tier 8, needs 48 Dex, 30 Spirit) |
+| 31 | **Blade Conduit**, **Gladiator's Prowess** (tier 9) and a pair of one-handed swords for weapon set 2 |
+| 33 | **Birth of Fury** (needs 45 Str): Flamewalker, and the full loop |
+
+### Stage 1 – levels 1–21: Charged Slash + Arctic Cyclone
+
+- **Weapon:** start with any sword. At level 5, switch to **Shiversting** (cheap to buy, level 5, 9 Str, 8 Dex).
+- **Skills:**
+  - **Charged Slash** is the main attack, with Immolate and Deliberation from level 6.
+  - **Arctic Cyclone** is for running through packs. It costs no mana and builds Freeze.
+- **PoB at level 12** (12 points): Charged Slash 115 DPS, Arctic Cyclone 90 DPS. Arctic Cyclone is free and keeps you moving, so spin through trash and slash the rest.
+- **Passives:**
+  - Points 1–5: **Attack Damage → Guts and Glory**.
+  - Points 6–8: **Attack Speed**.
+  - Points 9–12: **Armour and Evasion → Untouchable**.
+
+### Stage 2 – levels 22–30: Cyclone
+
+- At level 22, put **Cyclone** in with **Hit and Run, Immolate, Deliberation**. It stays the main skill from here on.
+- **PoB at level 22** (24 points):
+
+  | | Cyclone | Arctic Cyclone |
+  |---|---|---|
+  | Plain | 251 DPS | 132 DPS |
+  | With Shocked and Ignited enemies, Shocked Ground counted as described under "Numbers" | 580 DPS | 232 DPS |
+- **Mana:** Cyclone runs dry after about 20 seconds from full (cost 15/s, recovery 8/s). Arctic Cyclone is the free fallback. Keep a mana flask on the belt.
+- **Passives:**
+  - Points 13–20: **Two-Handed Damage**, attribute nodes, **Curved Weapon**.
+  - Points 21–24: **Overwhelm → Colossal Weapon**.
+- At level 26, add **Combat Frenzy**. It needs **48 Dex**, so put 3 attribute nodes into Dex and the rest into Str.
+
+### Stage 3 – levels 31–40: the full loop
+
+- At level 31:
+  - **Blade Conduit** on weapon set 1. It drops Shocked Ground, and Shiversting can use it.
+  - Two cheap one-handed swords on **weapon set 2**, with **Gladiator's Prowess** bound to that set.
+- At level 33, equip **Birth of Fury** (Flamewalker gives Ignited Ground).
+- The rotation is in "How it works" above.
+- **Passives** to 45 points (level 40):
+  - **Attack Damage and Accuracy → Unexpected Finesse**.
+  - **Electrocute Buildup, Lightning Damage**.
+  - **Incendiary** (Flammability Magnitude, Fire Damage).
+  - **Attack Speed**.
+- The level 40 build is the PoB code.
 
 ## Numbers (Path of Building, level 40)
 
