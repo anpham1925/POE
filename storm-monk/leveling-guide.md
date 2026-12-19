@@ -59,10 +59,11 @@ A skill gem's tier equals the Uncut Skill Gem level it needs; each gem level nee
 3. **Sunder my Enemies...**: Critical Hits ignore enemy elemental resistances. Take it once you crit often (usually early maps).
 4. **Lead me through Grace...**: Spirit from body armour ES/evasion. Take it once you have a good ES/evasion body armour; after this, **gear cannot give you Spirit**.
 
-> **Trade-off:** the endgame guide takes *The Soul Springs Eternal* instead of Sunder. Soul Springs also makes meta skills
-> (Cast on Critical, Mantra) reserve 50% less, so swapping it out costs about **33 Spirit** in PoB. With Sunder you will
-> likely have to drop one Spirit skill (e.g. Wind Dancer or Herald of Ice). Keeping Soul Springs instead costs about a
-> third of the slam's boss damage; the spin is barely affected.
+> **Spirit:** with all Spirit skills on, this setup is 57 Spirit short (the original guide's setup is 24 short in PoB too).
+> The PoB code therefore has **Wind Dancer turned off**, leaving 8 Spirit spare. Dropping it costs no damage or EHP in PoB;
+> every other option (a Herald, Elemental Conflux) costs 6–18% damage.
+> Alternative: take *The Soul Springs Eternal* instead of Sunder (meta skills reserve 50% less). That costs about a third of
+> the slam's boss damage; the spin is barely affected.
 
 ## Passive order
 
