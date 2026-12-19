@@ -142,9 +142,11 @@ option in PoB and taking the one that recovers the most mana per point of damage
 | Spin support: Rigwald's Ferocity → **Soul Drain** (mana when you Cull) | −165 |
 | Amulet anoint: Overwhelming Strike → **Efficient Casting** (15% mana regeneration, 20% mana cost efficiency) | −121 |
 | Spin support: Elemental Armament II → **Efficiency II** | −22 |
-| All 4 Emeralds: 3% Attack Speed → **10% increased amount of Mana Leeched** (rolls 8–12) | **+11** |
+| All 4 Emeralds: 3% Attack Speed → **10% increased amount of Mana Leeched** (rolls 8–12) | **+11** on bosses, −5 mapping |
 
-Result: spinning costs 90 mana per second and you recover 101, so **you can spin non-stop**. The cost is about
+Result: spinning costs 90 mana per second. Against bosses you recover 101 (**non-stop**); while mapping you recover 85,
+because leech scales with damage dealt, so you lose 5 per second: **about 2.8 minutes of spinning from full mana**,
+plenty for any pack (Melting Maelstrom covers the rest). The cost is about
 **26% less spin damage and 10% less slam damage** than the build before this fix; EHP is unchanged.
 Strength, Dexterity, Intelligence, Spirit and all resistances still pass in PoB.
 
