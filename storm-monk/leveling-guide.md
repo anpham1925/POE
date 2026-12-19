@@ -47,6 +47,8 @@ A skill gem's tier equals the Uncut Skill Gem level it needs; each gem level nee
 
 - **Whirling Assault:** Elemental Armament II, Magnified Area II, Close Combat I.
   Later swap in Rigwald's Ferocity, Garukhan's Resolve and Rakiata's Flow. These lineage supports **only drop in the endgame**.
+  **Endgame (PoB code):** Mana Leech, Efficiency II, Soul Drain, Garukhan's Resolve, Rakiata's Flow, so the spin pays for itself
+  (see *Mana sustain* below).
 - **Falling Thunder (finisher):** Culmination II, Nova Projectiles, Ricochet II, Elemental Armament II, Close Combat I.
   Culmination II builds Combo from your spin hits, so spin first, then slam.
 - **Act 5:** the optional quest *The Blighted* (Blighted Crypt) gives +40 permanent Spirit.
@@ -127,10 +129,27 @@ Melting Maelstrom hits you for 25% of your current Mana as Chaos damage when its
 "18% increased Armour, Evasion and Energy Shield" rune in the helmet and one in the boots for **Perfect Desert Runes**
 (+22% Fire resistance each). Fire, Cold and Lightning are now all at 75%; EHP goes up ~13%, ES drops by ~190.
 
-> **Mana warning:** in PoB, spinning costs ~359 mana per second, while regeneration plus leech recover ~94 per second
-> (with Melting Maelstrom active). You can spin for about 3 seconds from full mana, not non-stop. The original guide
-> has the same problem in PoB (286 cost vs 67 recovery). Plan to spin in bursts, finishing with Falling Thunder, and
-> watch your mana in game.
+## Mana sustain (endgame)
+
+The original guide's spin costs far more mana than it recovers (in PoB: 359 mana per second against 62 recovered),
+so you could only spin for about 3 seconds. The PoB code fixes this with five changes, picked by testing every mana
+option in PoB and taking the one that recovers the most mana per point of damage lost:
+
+| Change | Mana gap per second |
+|---|---|
+| Start | −303 |
+| Spin support: Magnified Area II → **Mana Leech** (no damage lost) | −206 |
+| Spin support: Rigwald's Ferocity → **Soul Drain** (mana when you Cull) | −165 |
+| Amulet anoint: Overwhelming Strike → **Efficient Casting** (15% mana regeneration, 20% mana cost efficiency) | −121 |
+| Spin support: Elemental Armament II → **Efficiency II** | −22 |
+| All 4 Emeralds: 3% Attack Speed → **10% increased amount of Mana Leeched** (rolls 8–12) | **+11** |
+
+Result: spinning costs 90 mana per second and you recover 101, so **you can spin non-stop**. The cost is about
+**26% less spin damage and 10% less slam damage** than the build before this fix; EHP is unchanged.
+Strength, Dexterity, Intelligence, Spirit and all resistances still pass in PoB.
+
+**Cheaper middle ground:** do only the first three changes (Mana Leech, Soul Drain, Efficient Casting). That costs
+only ~3% damage, and you can spin for about 7 seconds from full mana instead of 3. Melting Maelstrom extends that further.
 
 ## Gear priorities
 
