@@ -6,6 +6,9 @@ Endgame target: Whirling Assault spin + Falling Thunder slam, Invoker Monk with 
 Sources: gem unlock levels and passive order computed from Path of Building PoE2 v0.26.0 data;
 campaign notes from poe-vault's "Stormwave Monk Leveling Build" (updated Dec 16, 2026).
 
+**Path of Building:** the finished endgame build is in [pob-code.txt](pob-code.txt).
+In PoB (PoE2 v0.26.0 or newer): Import/Export Build → Import from code → paste the file's contents.
+
 > **Key fact:** Whirling Assault is a tier 11 gem, so you cannot use it before **character level 41**.
 > You level as a thunder-slammer first and switch to spinning later.
 
