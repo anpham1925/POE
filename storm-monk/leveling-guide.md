@@ -111,6 +111,27 @@ At gem level 20, Herald of Thunder needs 157 Dexterity, which this build can't r
 The PoB code runs **Herald of Thunder at gem level 16** (needs 116 Dexterity) and sets 3 more attribute nodes to Dexterity
 and 1 to Strength. Final: Strength 54/50, Dexterity 123/116, Intelligence 158/157.
 
+## Flasks, charms and resistances (endgame)
+
+| Slot | Item | Why |
+|---|---|---|
+| Flask 1 | Ultimate Life Flask: % increased Amount Recovered, % reduced Charges per use | Emergency Life; no unique life flask helped in PoB |
+| Flask 2 | **Melting Maelstrom** (unique Ultimate Mana Flask) | Raises mana recovery from ~36 to ~68 per second while active, the only flask that helps mana |
+| Charm 1 | Thawing Charm: Recover Mana when Used, % increased Charges gained | Freeze immunity |
+| Charm 2 | Stone Charm: same mods | Stun immunity while spinning in melee range |
+| Charm 3 | Grounding Charm: same mods | Shock immunity; only works if your belt rolls 3 charm slots |
+
+Melting Maelstrom hits you for 25% of your current Mana as Chaos damage when its effect ends.
+
+**Fire resistance:** the original guide's gear leaves Fire resistance at 40%. The PoB code swaps one
+"18% increased Armour, Evasion and Energy Shield" rune in the helmet and one in the boots for **Perfect Desert Runes**
+(+22% Fire resistance each). Fire, Cold and Lightning are now all at 75%; EHP goes up ~13%, ES drops by ~190.
+
+> **Mana warning:** in PoB, spinning costs ~359 mana per second, while regeneration plus leech recover ~94 per second
+> (with Melting Maelstrom active). You can spin for about 3 seconds from full mana, not non-stop. The original guide
+> has the same problem in PoB (286 cost vs 67 recovery). Plan to spin in bursts, finishing with Falling Thunder, and
+> watch your mana in game.
+
 ## Gear priorities
 
 | Mod | Spin | Slam |
