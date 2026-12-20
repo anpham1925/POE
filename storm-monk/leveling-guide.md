@@ -1,172 +1,298 @@
-# Thunder Monk (Invoker) – Leveling Guide
+# Thunder Monk (Invoker) – Leveling to Endgame Guide
 
 Path of Exile 2, patch 1.0 (Conquerors of Wraeclast).
-Endgame target: Whirling Assault spin + Falling Thunder slam, Invoker Monk with a quarterstaff.
+You level as a thunder-slammer (Falling Thunder) and switch at level 41 to a Whirling Assault spin with Falling
+Thunder as the finisher. Invoker Monk with a quarterstaff.
 
-Sources: gem unlock levels and passive order computed from Path of Building PoE2 v0.26.0 data;
-campaign notes from poe-vault's "Stormwave Monk Leveling Build" (updated Dec 16, 2026).
+Sources: gem unlock levels, trees and all numbers from Path of Building PoE2 v0.26.0; skill and item text checked
+on poe2db (1.0.0c); campaign notes from poe-vault's "Stormwave Monk Leveling Build" (Dec 16, 2026).
 
-**Path of Building:** the finished endgame build is in [pob-code.txt](pob-code.txt).
-In PoB (PoE2 v0.26.0 or newer): Import/Export Build → Import from code → paste the file's contents.
+**Path of Building** (PoE2 v0.26.0 or newer: Import/Export Build → Import from code → paste the file's contents):
+- [pob-code.txt](pob-code.txt): **level 40**, Falling Thunder. Complete: 4 ascendancy points, every gear slot, flasks and charms.
+- [pob-code-endgame.txt](pob-code-endgame.txt): **level 90**, Whirling Assault + Falling Thunder, maps. Complete: all 8 ascendancy
+  points, every gear slot, jewel, flasks and charms.
 
-> **Key fact:** Whirling Assault is a tier 11 gem, so you cannot use it before **character level 41**.
-> You level as a thunder-slammer first and switch to spinning later.
+Both pass every check: attributes, Spirit, 75% resistances, and every gem and unique exists in 1.0.
+
+> **Key fact:** Whirling Assault is a tier 11 gem, so you can't use it before **character level 41**.
+
+## Ascendancy: Invoker
+
+| When | Points | Take |
+|---|---|---|
+| **Act 2**: Trial of the Sekhemas | 1–2 | Shock Effect → **I am the Thunder...** (15% of damage as extra Lightning; Shocking can create Shocked Ground) |
+| **Act 3**: Trial of Chaos | 3–4 | Elemental Damage → **...and I Shall Rage** (grants **Unbound Avatar**) |
+| Endgame trials | 5–6 | Critical Damage → **Sunder my Enemies...** (Critical Hits ignore enemy elemental resistances). Take it once you crit often. |
+| Endgame trials | 7–8 | Evasion and Energy Shield → **Lead me through Grace...** (Spirit from your body armour). Take it once you have a good evasion/ES body armour. |
+
+The level 40 code has points 1–4; the endgame code has all 8.
+
+### The ascendancy skills, and how they fit
+
+Invoker grants three skills. The old version of this guide used none of them.
+
+| Skill (node) | What it does (poe2db) | In this build |
+|---|---|---|
+| **Unbound Avatar** (...and I Shall Rage) | Inflicting elemental ailments (Shock, Chill, Freeze, Ignite) with hits builds Unbound Fury. At 100 Fury, use the skill to become **Unbound for 8–10 s: 50% more Elemental Damage**, and all hit damage builds every ailment. 12 s cooldown. | **Taken.** Everything here Shocks and Chills, so Fury fills fast, especially in packs. Press it when it lights up. PoB, level 90 while Unbound: spin **+43%**, slam **+47%**. At level 40: +44%. |
+| **Elemental Expression** (...and Scatter Them to the Winds) | Melee Critical Hits trigger an explosion, bolt or icy wave (0.25 s cooldown). Which one depends on your Str/Dex/Int. | Good: about 6k DPS on top of the spin in PoB. But it costs 2 more points than Sunder alone, and you'd lose Grace (Spirit) or Rage. |
+| **Meditate** (Faith is a Choice) | Channel to recharge Energy Shield, which can overflow. Ends when you're hit. | A standing-still defensive skill. It doesn't fit a build that spins through packs. |
+
+### Why these 8 points
+
+Tested in PoB on the old guide's endgame build (spin and slam DPS, Spirit). The percentages are relative, so they carry over to the new build:
+
+| 8 points | Spin | Slam | Spirit | Verdict |
+|---|---|---|---|---|
+| Thunder, Blizzard, Sunder, Grace (old guide) | baseline | baseline | passes | Safe, but uses none of the ascendancy skills. |
+| **Thunder, Rage, Sunder, Grace** (used) | −11% when not Unbound, **+25% while Unbound**; about +11% overall if you're Unbound 60% of the time | −10% / +32% | passes | **Used.** Better than Blizzard once you're Unbound more than **31%** of the time. The most you can be Unbound is about 80% (10 s out of 12). |
+| Thunder, Sunder, Scatter, Grace | −10%, plus Elemental Expression ≈ +11% | −9% | passes | About even with the old setup. Rage is stronger. |
+| Thunder, Blizzard, Sunder, Scatter (no Grace) | +2.5% | +2% | **fails by 134 Spirit** | Without Grace, the Spirit skills don't fit. |
+| Thunder, Blizzard, Rage, Sunder (no Grace) | +1% | +1% | **fails** | Same problem. |
+
+At level 40, Blizzard instead of Rage would give +1.8%, while Unbound gives +44%. So Rage wins as soon as you're
+Unbound even 5% of the time.
+
+The other Monk ascendancies were compared on what they do, not in PoB:
+- **Acolyte of Chayula** is built around Chaos damage and Flames of Chayula.
+- **Martial Artist** is built around Combo, Hollow techniques and rune tattoos.
+
+Neither has extra elemental damage, a way to ignore resistances on crits, or Spirit from armour. This build needs all three.
+
+## Spirit: what to reserve and when
+
+You get Spirit from three campaign quests:
+- Act 1, King in the Mists: +30.
+- Act 3, Ignagduk: +30.
+- Interlude 3, Lythara (Kriar Village): +40.
+
+Gear can add more: an amulet or body armour can roll +30 to +50 Spirit, and a Solar Amulet has +10–15 Spirit as its implicit.
+*(The old guide said "Act 5, The Blighted, +40 Spirit". That's wrong for 1.0: the +40 is Lythara in Interlude 3.)*
+
+Once you take **Lead me through Grace...**, gear can't give you Spirit any more. Instead you get +1 Spirit per 8 energy
+shield and per 20 evasion on your body armour. The endgame body armour gives **136 Spirit** this way.
+
+| Stage | Spirit | Reserve | Left |
+|---|---|---|---|
+| Level 10 (King in the Mists) | 30 | **Herald of Thunder** | 0 |
+| Level 26 to Act 3 | 30 + gear | + **Lingering Illusion** once gear Spirit reaches 60 | – |
+| Level 40 (PoB code) | 60 quests + 12 amulet + 35 body = **107** | Herald of Thunder, Lingering Illusion, **Wind Dancer** (90) | 17 |
+| Endgame, with Grace (PoB code) | 100 quests + 136 body = **236** | **Cast on Critical** (100) with Profane Ritual, Herald of Thunder (30), **Elemental Conflux** (54), **Attrition** (30) | 22 |
+
+| Option | Verdict |
+|---|---|
+| **Herald of Thunder** | Core from level 10. Killing Shocked enemies makes your next attacks release lightning bolts, and Coming Calamity (endgame tree) gives 40% Lightning damage while it's active. |
+| **Lingering Illusion** | Dodge rolling leaves a copy; when enemies destroy it you get a Power Charge, which Falling Thunder spends. Use it while leveling. At endgame Cast on Critical (Profane Ritual) gives the charges instead. |
+| **Wind Dancer** | Evasion stages that become a knockback when you're hit. Cheap defence for leveling. At endgame it's turned off: the Spirit goes to damage. |
+| **Cast on Critical** + Profane Ritual | Endgame, 100 Spirit. Crits fill it, it casts Profane Ritual, and each ritual gives a Power Charge. That feeds Charged Staff and Falling Thunder. |
+| **Elemental Conflux** | Endgame: 53–59% more damage of a random element. Worth 13% spin and 16% slam in PoB. Needs 103+ Int, which the endgame has. |
+| **Attrition** | Endgame, replaces Herald of Ice. Up to 59% more hit damage against Rares and Uniques the longer they're near you. PoB, boss 30 s into the fight: spin **+14%**, slam **+14%**. Gem level 13 (needs 51 Str); higher levels need more Str than the build has. |
+| Herald of Ice | Was in the old guide's endgame. Worth only 0.7% in PoB (the build rarely Shatters), so its 50 Spirit goes to Attrition. The gem stays in the PoB code, turned off. |
+| Banners, other heralds | Not picked: the Spirit is already used. |
 
 ## Skill gem unlock levels
 
-A skill gem's tier equals the Uncut Skill Gem level it needs; each gem level needs a character level.
+A skill gem's tier equals the Uncut Skill Gem level it needs, and each gem level needs a character level.
 
 | Character level | Unlocks |
 |---|---|
-| 1 | **Falling Thunder**, Killing Palm, Glacial Cascade, Frost Bomb |
-| 10 | **Herald of Thunder**, Wind Dancer, Ghost Dance |
+| 1 | **Falling Thunder**, Killing Palm, Frost Bomb, Glacial Cascade |
+| 10 | **Herald of Thunder**, Wind Dancer |
 | 14 | Tempest Flurry, Ice Strike |
 | 22 | **Storm Wave, Siphoning Strike** |
-| 26 | Lingering Illusion |
+| Act 2 trial | **I am the Thunder...** |
+| 26 | **Lingering Illusion** |
 | 31 | Charged Staff, Mantra of Destruction |
+| Act 3 trial | **...and I Shall Rage**: Unbound Avatar |
 | **41** | **Whirling Assault** |
-| 58 | Cast on Critical |
+| 52 | Flicker Strike |
+| 58 | Cast on Critical, Elemental Conflux |
 
-## Stage 1 – levels 1–21 (Act 1 to early Act 2)
+## Leveling plan
 
-- **Main skill:** Falling Thunder + Elemental Armament I + Fist of War I.
-- **Bosses:** Glacial Cascade + Concentrated Area. Hit with the tip of the cascade, where the damage is highest.
-- **Packs:** Killing Palm executes low-life enemies and grants Power Charges; Falling Thunder spends them (30% more damage per charge).
-- **Level 10:** turn on Herald of Thunder.
-- **Weapon:** buy quarterstaffs from vendors (flat Lightning damage, % Physical damage, attack speed). Check vendors every town visit.
-  - **Option:** the Hollow Palm Technique keystone lets you fight unarmed, with damage based on skill level, so you don't need to find a staff. Refund it once you find a good staff (around Act 4).
+### Stage 1: levels 1–21 (Act 1 to early Act 2)
+- **Main skill:** Falling Thunder + Elemental Armament I + Concentrated Area.
+- **Bosses:** Glacial Cascade. Hit with the tip of the cascade, where the damage is highest.
+- **Packs:** Killing Palm executes low-life enemies and grants Power Charges. Falling Thunder spends them (30% more damage per charge).
+- **Level 10:** Herald of Thunder.
+- **Weapon:** buy quarterstaffs from vendors (flat Lightning, % Physical, attack speed). Check vendors at every town visit.
+  - **Option:** the Hollow Palm Technique keystone lets you fight unarmed, with damage based on skill level, so you don't need to find a staff. Refund it once you find a good staff.
 
-## Stage 2 – levels 22–40 (Acts 2–4)
-
-- **Loop:** Storm Wave (applies Shock) → Siphoning Strike on Shocked enemies (Power Charges) → Falling Thunder (spends charges). On bosses, open with Frost Bomb for Exposure.
-- **Falling Thunder supports:** add Nova Projectiles, then Close Combat I and Culmination I as they drop.
+### Stage 2: levels 22–40 (Acts 2–4)
+- **Loop:** Storm Wave (applies Shock) → Siphoning Strike on Shocked enemies (Power Charges) → Falling Thunder (spends them).
+  On bosses, open with Frost Bomb for Exposure. When Unbound Avatar lights up, press it before Falling Thunder.
+- **Falling Thunder supports** (picked by a search over every obtainable support, +106% over the old guide's set):
+  Concentrated Area, Elemental Focus, Lightning Attunement, Elemental Armament II, Close Combat II.
 - **Act 3:** the first guaranteed Lesser Jeweller's Orb is in Sandswept Marsh. Use it on Falling Thunder.
-- **Level 26:** Lingering Illusion. Dodge rolling leaves a copy of you; when enemies destroy it you gain a Power Charge.
+- **Level 26:** Lingering Illusion.
 
-## Stage 3 – level 41 onward (switch to the spin)
+### Stage 3: level 41 onward (switch to the spin)
+- **Whirling Assault** becomes the main skill. Falling Thunder stays as the finisher.
+  Early on: Elemental Armament II, Magnified Area II, Close Combat I. Then move toward the endgame set below as lineage supports drop.
+- **Acts 4 and after:** Greater Jeweller's Orbs give a 4th support slot. Put it on Falling Thunder first.
 
-- **Whirling Assault:** Elemental Armament II, Magnified Area II, Close Combat I.
-  Later swap in Rigwald's Ferocity, Garukhan's Resolve and Rakiata's Flow. These lineage supports **only drop in the endgame**.
-  **Endgame (PoB code):** Mana Leech, Efficiency II, Soul Drain, Garukhan's Resolve, Rakiata's Flow, so the spin pays for itself
-  (see *Mana sustain* below).
-- **Falling Thunder (finisher):** Culmination II, Nova Projectiles, Ricochet II, Elemental Armament II, Close Combat I.
-  Culmination II builds Combo from your spin hits, so spin first, then slam.
-- **Act 5:** the optional quest *The Blighted* (Blighted Crypt) gives +40 permanent Spirit.
-- **Act 6:** Greater Jeweller's Orbs → 4th support slot on Falling Thunder first.
+## Level 40 (the PoB code)
 
-## Ascendancy order (8 points)
+### Gems
 
-1. **I am the Thunder...** (first trial, ~level 20–30): 15% of damage as extra Lightning, chance to create Shocked Ground.
-2. **I am the Blizzard...**: 15% of damage as extra Cold. Works immediately.
-3. **Sunder my Enemies...**: Critical Hits ignore enemy elemental resistances. Take it once you crit often (usually early maps).
-4. **Lead me through Grace...**: Spirit from body armour ES/evasion. Take it once you have a good ES/evasion body armour; after this, **gear cannot give you Spirit**.
-
-> **Spirit:** with all Spirit skills on, this setup is 57 Spirit short (the original guide's setup is 24 short in PoB too).
-> The PoB code therefore has **Wind Dancer turned off**, leaving 8 Spirit spare. Dropping it costs no damage or EHP in PoB;
-> every other option (a Herald, Elemental Conflux) costs 6–18% damage.
-> Alternative: take *The Soul Springs Eternal* instead of Sunder (meta skills reserve 50% less). That costs about a third of
-> the slam's boss damage; the spin is barely affected.
-
-## Passive order
-
-Each notable with the small nodes leading to it, ranked by gain per point in the finished build.
-Quest rewards give extra points, so you reach these counts faster than your character level.
-
-| Points spent | Notable | Gain |
+| Skill | Level | Supports |
 |---|---|---|
-| 5 | Flow Like Water | 3.6% |
-| 7 | Mindful Awareness (defensive) | 1.8% |
-| 14 | Moment of Truth (via Crashing Wave) | 4.1% |
-| 16 | Essence of the Storm | 3.3% |
-| 18 | Flow State | 2.2% |
-| 23 | Concussive Attack | 2.8% |
-| 34 | Martial Artistry | 5.5% |
-| 36 | Whirling Assault notable | 3.6% |
-| 42 | Chakra of Impact | 6.6% |
-| 48 | Honed Blade | 5.5% |
-| 53–68 | Cooked, Coming Calamity, Overflowing Power, Maiming Strike | 2–3% each |
-| 71–89 | Catalysis, Spectral Ward, Reaching Strike, Rapid Strike, Subterfuge Mask | 1.5–3.6% each |
-| 103 | Glaciation | 2.3% |
+| Falling Thunder | 10 | Concentrated Area, Close Combat II, Elemental Focus, Elemental Armament II, Lightning Attunement |
+| Storm Wave | 10 | Magnified Area I |
+| Siphoning Strike, Killing Palm, Frost Bomb | 10 | – |
+| Herald of Thunder, Lingering Illusion, Wind Dancer | 10 | – (Spirit) |
+| Unbound Avatar | from the ascendancy | – |
 
-Points 104–130 only path to jewel sockets (nodes like Prospero's Pact and Clever Construction add nothing on their own).
-Skip that stretch until you have jewels, and spend those ~26 points on Life/ES or damage instead.
+### Passive tree (45 points)
 
-## Jewels (endgame)
+Notables: **Flow Like Water**, **Step Like Mist**, **Mindful Awareness**, **Moment of Truth**, **Essence of the Storm**,
+**Flow State**, **Concussive Attack**, **Blinding Strike**, **Dizzying Sweep**, **Conservative Casting**, plus Attack Damage,
+Attack Area and Critical Damage small nodes. The PoB code has the exact tree. Attribute nodes: enough Dex and Int
+to reach 65 each (the level 10 gems need 65 of both).
 
-The build has 4 jewel sockets. PoB tested every mod that can roll on a Ruby, Emerald or Sapphire, plus all 15 unique jewels,
-in every socket. The best in all 4 sockets is the same rare **Emerald**:
+### Gear (every slot, level 40 rares with mid rolls)
 
-| Mod | Roll range in 1.0 | Value in the PoB code |
+| Slot | Base | Mods |
 |---|---|---|
-| % increased Critical Damage Bonus | 12–18 | 15 |
-| % increased Attack Speed | 2–4 | 3 |
-| % increased Damage with Quarterstaves | 9–12 | 11 |
-| % increased Attack Damage | 8–12 | 10 |
+| Weapon | Slicing Quarterstaff | 90% increased Physical Damage, Adds 2 to 55 Lightning, +2 to Level of all Melee Skills, 14% Attack Speed, +14% Critical Damage Bonus |
+| Body | Scalper's Jacket | +70 Life, 48% increased Evasion and ES, **+35 Spirit**, Fire/Cold/Lightning 22% |
+| Helmet | Tribal Mask | +65 Life, 22% Critical Hit Chance, Fire/Cold 22%, +15 Int |
+| Gloves | Spiral Wraps | +60 Life, Adds 1 to 25 Lightning to Attacks, 9% Attack Speed, Lightning 22%, +15 Dex |
+| Boots | Hunting Shoes | +60 Life, 25% Movement Speed, Fire/Cold/Lightning 22% |
+| Belt | Long Belt (2 charm slots) | +70 Life, +50 Mana, Fire/Cold/Lightning 22% |
+| Amulet | **Solar Amulet** (+12 Spirit implicit) | +65 Life, 22% Critical Hit Chance, 32% Mana Regeneration, +15 Dex, +15 Int |
+| Ring 1 | Prismatic Ring | +60 Life, Adds 1 to 20 Lightning to Attacks, 25% Mana Regeneration, Cold/Lightning 22% |
+| Ring 2 | Prismatic Ring | +60 Life, Adds 1 to 20 Lightning to Attacks, 25% Mana Regeneration, Fire 22%, +15 Dex |
 
-Four of them add about **+29% spin and +28% slam damage**. Each one is worth ~5%, more than the guide's Heart of the Well (~4.7%).
-Any Emerald with 2–3 of these mods is a good jewel; Critical Damage Bonus and Attack Speed matter most.
-Megalomaniac (used by the guide) has random notables, so PoB can't rate it until you have a specific one.
+Priority: weapon damage, then Spirit on the body or amulet (it's what pays for the third Spirit skill), then resistances.
+There's no jewel socket on the level 40 tree. The first jewels come at endgame.
 
-## Attribute requirements
+### Flasks and charms
 
-At gem level 20, Herald of Thunder needs 157 Dexterity, which this build can't reach without breaking its Intelligence.
-The PoB code runs **Herald of Thunder at gem level 16** (needs 116 Dexterity) and sets 3 more attribute nodes to Dexterity
-and 1 to Strength. Final: Strength 54/50, Dexterity 123/116, Intelligence 158/157.
+| Slot | Item |
+|---|---|
+| Flask 1 | Gargantuan Life Flask: % increased Amount Recovered, % reduced Charges per use |
+| Flask 2 | Gargantuan Mana Flask: same mods. You'll drink it a lot: see Mana |
+| Charm 1 | Stone Charm (stun immunity): Recover Mana when Used, Gains Charges per Second |
+| Charm 2 | Thawing Charm (freeze immunity): same mods |
 
-## Flasks, charms and resistances (endgame)
+### Numbers (Path of Building, level 40)
+
+| | Mapping | Boss |
+|---|---|---|
+| Falling Thunder DPS | 10,654 | 7,246 |
+| while Unbound | 15,577 | 10,465 |
+
+- **Life** 1,100, **ES** 210, **EHP** 3,428. **Resistances** 75/75/75, Chaos 0.
+- **Attributes:** Str 37/5, Dex 66/65, Int 66/65. **Spirit** 107, 17 left.
+- PoB counts only the quest rewards a level 40 character has (no Lythara Spirit, no later Life/Mana rewards).
+- **Mana:** Falling Thunder used non-stop costs 50/s against 34/s recovered, so 25 s from full.
+  - In the real loop you also use Storm Wave and Siphoning Strike, and drink the mana flask.
+  - Conservative Casting and the Mana Cost Efficiency nodes are in the tree for this. They cost 3.5% damage and halved the gap.
+  - **Non-stop option:** Close Combat II → **Mana Leech** gives +25/s but −18% damage.
+
+## Endgame (level 90, maps)
+
+### What changes from level 40
+- **Whirling Assault** is the main skill and **Falling Thunder** the finisher (Culmination II builds Combo from your spin hits, so spin, then slam).
+- The **last 4 ascendancy points**: Sunder my Enemies and Lead me through Grace.
+- **Spirit 236** pays for Cast on Critical, Elemental Conflux and Attrition (see Spirit).
+- Lineage supports (endgame drops) go into the main skills. See the fallback below if you don't have them.
+
+### Gems (endgame)
+
+| Skill | Supports |
+|---|---|
+| Whirling Assault | Mana Leech, Efficiency II, Soul Drain, Garukhan's Resolve, Rakiata's Flow |
+| Falling Thunder | Culmination II, Concentrated Area, Elemental Focus, Elemental Armament II, Close Combat II |
+| Charged Staff | Prolonged Duration II, Blinding Potency, Blazing Critical, Innervate, Esh's Radiance |
+| Mantra of Destruction | Prolonged Duration II, Mobility, Charge Profusion II, Chaos Mastery, Ailith's Chimes |
+| Flicker Strike | Hit and Run, Concentrated Area, Close Combat I, Elemental Armament II, Elemental Focus |
+| Cast on Critical + Profane Ritual | Overabundance II, Charge Profusion II, Energy Retention, Boundless Energy II |
+| Herald of Thunder (gem level 16) | Magnified Area II, Elemental Armament II, Lightning Mastery, Elemental Focus, Oisin's Oath |
+| Attrition (gem level 13) | – |
+| Herald of Ice (turned off) | Magnified Area II, Uruk's Smelting, Armour Explosion, Deadly Herald, Uul-Netol's Embrace |
+| Elemental Conflux | Fire Mastery, Uhtred's Augury, Dialla's Desire |
+| Unbound Avatar | from the ascendancy |
+
+Herald of Thunder stays at gem level 16: at level 20 it needs 157 Dex.
+
+The support search rerun on the new tree changed Falling Thunder: Nova Projectiles → Concentrated Area,
+Ricochet II → Elemental Focus, and Close Combat I → Close Combat II. That's **+69%** slam damage.
+
+### Passive tree (113 points)
+
+**The old tree was over budget.** It spent 135 points; even a level 100 character only has 123 (99 from levels
+plus 24 from quests). The new tree fits level 90 (113 points). It was cut by removing whole branches, least loss per
+point first, so defence stayed the same: three jewel-socket detours (Prospero's Pact/Clever Construction,
+Intense Dose, Crypt Keeper/Touch of the Grave) and the Daze nodes.
+
+Notables: Flow Like Water, Mindful Awareness, Moment of Truth, Crashing Wave, Essence of the Storm, Flow State,
+Concussive Attack, Martial Artistry, Whirling Assault, Chakra of Impact, Honed Blade, Cooked, Coming Calamity,
+Overflowing Power, Maiming Strike, Catalysis, Spectral Ward, Reaching Strike, Rapid Strike, Subterfuge Mask,
+Glaciation, Endless Blizzard. Attributes end at Str 54/50, Dex 123/116, Int 158/157.
+
+### Jewel (1 socket)
+
+One rare **Emerald**: 15% Critical Damage Bonus, 10% increased amount of Mana Leeched, 11% Damage with Quarterstaves,
+10% Attack Damage. With only one socket left, a jewel with Critical Damage Bonus and Attack Speed is the damage choice.
+Keep the mana leech roll if the spin runs dry.
+
+### Gear (endgame, every slot)
+
+Item level 82 rares, mostly **one tier below the top roll** (checked against PoB's 1.0 mod tables). The old guide's
+gear used top-tier rolls everywhere, and two of its mods can't exist in 1.0:
+- **8.9% mana leech on a ring:** the ring maximum is 6.9%.
+- **70% increased maximum Energy Shield on an amulet:** the amulet maximum is 50%.
+
+| Slot | Base | Mods |
+|---|---|---|
+| Weapon | Bladed Quarterstaff | 160% increased Physical Damage, Adds 13 to 231 Lightning, 110% increased Elemental Damage with Attacks, +4 to Level of all Melee Skills, +21% Critical Damage Bonus. Runes: 2× 40% increased Elemental Damage with Attacks, 1× Gain 5% of Damage as Extra Damage of all Elements |
+| Helmet | Ancestral Tiara | +49 Life, +63 ES, 84% increased ES, 31% Critical Hit Chance, Fire 40%, Lightning 45%; runes: +22% Fire Resistance, 18% increased Armour, Evasion and ES |
+| Body | Sleek Jacket | +146 Evasion, +57 ES, 140% increased Evasion and ES, Cold 35%, Lightning 35%; runes: 3× 18% increased Armour, Evasion and ES |
+| Gloves | Polished Bracers | Adds 13 to 20 Fire and 3 to 59 Lightning to Attacks, Adds 5 to 12 Physical to Attacks, +2 to Level of all Melee Skills, 29% Critical Damage Bonus, 8% Attack Speed |
+| Boots | Sekhema Sandals | 91% increased ES, 35% Movement Speed, Chaos 27%; rune: +22% Fire Resistance |
+| Belt | **Ingenuity** (unique) | 2 charm slots, 20–30% increased bonuses from each ring |
+| Amulet | Pearlescent Amulet | anointed **Efficient Casting**; +22 all Attributes, 16% all Elemental Resistances, 45% increased maximum ES, 30% Global Defences |
+| Ring 1 | Breach Ring | Adds 22 to 34 Fire and 18 to 28 Cold to Attacks, Adds 1 to 6 Lightning to Attacks, Cold 40%, 14% all Elemental, 6.5% Physical Attack Damage leeched as Mana |
+| Ring 2 | Breach Ring | Adds 16 to 26 Fire and 15 to 27 Physical to Attacks, 14% all Elemental, Chaos 23%, 19% Rarity |
+
+### Flasks and charms (endgame)
 
 | Slot | Item | Why |
 |---|---|---|
-| Flask 1 | Ultimate Life Flask: % increased Amount Recovered, % reduced Charges per use | Emergency Life; no unique life flask helped in PoB |
-| Flask 2 | **Melting Maelstrom** (unique Ultimate Mana Flask) | Raises mana recovery from ~36 to ~68 per second while active, the only flask that helps mana |
+| Flask 1 | Ultimate Life Flask: % increased Amount Recovered, % reduced Charges per use | Emergency Life |
+| Flask 2 | **Melting Maelstrom** (unique Ultimate Mana Flask, level 60) | Lasts 200–250% longer and keeps working when your mana is full. Every 3 s it deals the mana you spent as Chaos damage around you. When it ends it hits you for 25% of your current mana. |
 | Charm 1 | Thawing Charm: Recover Mana when Used, % increased Charges gained | Freeze immunity |
-| Charm 2 | Stone Charm: same mods | Stun immunity while spinning in melee range |
-| Charm 3 | Grounding Charm: same mods | Shock immunity; only works if your belt rolls 3 charm slots |
+| Charm 2 | Stone Charm: same | Stun immunity while spinning in melee |
+| Charm 3 | Grounding Charm: same | Shock immunity (needs Ingenuity at 3 charm slots, or a 3-slot belt) |
 
-Melting Maelstrom hits you for 25% of your current Mana as Chaos damage when its effect ends.
+### Numbers (Path of Building, level 90)
 
-**Fire resistance:** the original guide's gear leaves Fire resistance at 40%. The PoB code swaps one
-"18% increased Armour, Evasion and Energy Shield" rune in the helmet and one in the boots for **Perfect Desert Runes**
-(+22% Fire resistance each). Fire, Cold and Lightning are now all at 75%; EHP goes up ~13%, ES drops by ~190.
+| | Mapping | Boss | While Unbound (mapping / boss) |
+|---|---|---|---|
+| Whirling Assault | 23,402 | 50,232 | 32,951 / 71,948 |
+| Falling Thunder | 254,509 | 299,761 | 376,294 / 441,003 |
 
-## Mana sustain (endgame)
+Boss numbers assume the boss has been near you for 30 seconds (Attrition).
 
-The original guide's spin costs far more mana than it recovers (in PoB: 359 mana per second against 62 recovered),
-so you could only spin for about 3 seconds. The PoB code fixes this with five changes, picked by testing every mana
-option in PoB and taking the one that recovers the most mana per point of damage lost:
+- **Life** 1,337, **ES** 3,878, **Evasion** 5,636, **EHP** 17,405.
+- **Resistances** 75/75/75, Chaos 55.
+- **Attributes:** Str 54/51, Dex 123/116, Int 158/157. **Spirit** 236, 22 left.
+- **Mana:** the spin costs 78/s.
+  - **Bosses:** you recover 71/s, which lasts long fights.
+  - **Mapping:** you recover 61/s. That's **42 s of non-stop spinning from full mana**, before Melting Maelstrom and the charms.
+  - The sustain search's next fix (a Mana Cost Efficiency node instead of an Evasion/ES node) costs 4.6% EHP for +6/s. It isn't taken.
 
-| Change | Mana gap per second |
-|---|---|
-| Start | −303 |
-| Spin support: Magnified Area II → **Mana Leech** (no damage lost) | −206 |
-| Spin support: Rigwald's Ferocity → **Soul Drain** (mana when you Cull) | −165 |
-| Amulet anoint: Overwhelming Strike → **Efficient Casting** (15% mana regeneration, 20% mana cost efficiency) | −121 |
-| Spin support: Elemental Armament II → **Efficiency II** | −22 |
-| All 4 Emeralds: 3% Attack Speed → **10% increased amount of Mana Leeched** (rolls 8–12) | **+11** on bosses, −5 mapping |
+Spin damage is lower than the old guide's (78k boss). That's because the tree is now within the 113-point budget and the gear
+uses realistic rolls. While Unbound, the spin is back to 72k. The slam is higher than before (300k vs 257k on bosses).
 
-Result: spinning costs 90 mana per second. Against bosses you recover 101 (**non-stop**); while mapping you recover 85,
-because leech scales with damage dealt, so you lose 5 per second: **about 2.8 minutes of spinning from full mana**,
-plenty for any pack (Melting Maelstrom covers the rest). The cost is about
-**26% less spin damage and 10% less slam damage** than the build before this fix; EHP is unchanged.
-Strength, Dexterity, Intelligence, Spirit and all resistances still pass in PoB.
+## If you can't get the uniques
 
-**Cheaper middle ground:** do only the first three changes (Mana Leech, Soul Drain, Efficient Casting). That costs
-only ~3% damage, and you can spin for about 7 seconds from full mana instead of 3. Melting Maelstrom extends that further.
-
-## Gear priorities
-
-| Mod | Spin | Slam |
-|---|---|---|
-| 20% increased Critical Hit Chance | +12% | +10% |
-| +1 to Level of all Melee Skills | +8% | +5% |
-| 10% increased Attack Speed | +7% | +8% |
-| +10% Critical Damage Bonus | +6% | +5% |
-| Gain 5% of Damage as Extra Lightning | +5% | +4% |
-| Adds Lightning/Fire damage to Attacks | +4% | +3% |
-| Adds Physical damage to Attacks | +2% | +3% |
-
-"% increased Lightning Damage" is nearly worthless (+2%). For defence, +50 Energy Shield (+3.7% EHP) beats +50 Life (+1.2%).
-Use runes to keep resistances at 75% throughout the campaign.
+| Unique | What it gives | Replace with | Loss (PoB, level 90) |
+|---|---|---|---|
+| **Ingenuity** (belt) | 20–30% stronger rings, charm slots | A rare Utility Belt: +150 Life, +70 Mana, Fire/Cold/Lightning 30%, 3 charm slots | Spin **−4.5%**, slam −4.1%, EHP +1.3%. Resistances stay capped. |
+| **Melting Maelstrom** (flask) | Long mana flask that works while you spin, plus Chaos damage | An Ultimate Mana Flask of the Chemist, and a 3rd charm with "Recover Mana when Used" | No damage loss. You'll stop to drink more often while mapping (42 s of spinning per full mana bar). |
+| **Lineage supports** (Garukhan's Resolve, Rakiata's Flow, Esh's Radiance, Ailith's Chimes, Oisin's Oath, Uruk's Smelting, Uul-Netol's Embrace, Uhtred's Augury, Dialla's Desire) | Endgame-drop supports | Rerun of the support search without any lineage gem: Whirling Assault gets **Culmination II** in place of Soul Drain; Charged Staff, Mantra and the Heralds just lose their lineage support. Fill the freed slots with any plain support you have. | Spin **−27%** (23.5k vs 32.2k averaged; the freed slots were left empty in this test, so the real loss is a bit smaller), slam −2%, EHP unchanged. Elemental Conflux reserves 6 more Spirit without Dialla's Desire. That still fits, because Herald of Ice is off. |
 
 ## Permanent campaign buffs
 
@@ -177,9 +303,13 @@ Use runes to keep resistances at 75% throughout the campaign.
 | Act 4 Eye of Hinekora | All three resistance tattoos |
 | Act 4 Tribal Medicine | Rakiata's Lesson (Evasion as Deflection) |
 | Act 4 Solitary Confinement | Life Flask recovery |
+| Interlude 3, Lythara | **+40 Spirit** |
 
 ## Caveats
 
-- Act-to-level ranges are approximate.
-- The passive order is ranked with endgame gear; early on, any damage node near your path is fine.
-- These numbers come from Path of Building calculations, not in-game testing.
+- PoB does not simulate how often you're Unbound. The "while Unbound" numbers are with the buff up.
+  Unbound Fury needs elemental ailments on hits, so you'll have it up more in packs than on a single boss.
+- Elemental Expression and Herald bolts/explosions aren't counted in PoB's numbers.
+- Act-to-level ranges are approximate. Endgame rares use mid rolls, so your exact rolls will move the numbers. Keep the checks
+  (75% resistances, Dex/Int requirements, Spirit) rather than the exact mods.
+- These numbers come from Path of Building, not in-game testing.
