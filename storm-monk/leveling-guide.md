@@ -75,7 +75,7 @@ shield and per 20 evasion on your body armour. The endgame body armour gives **1
 |---|---|---|---|
 | Level 10 (King in the Mists) | 30 | **Herald of Thunder** | 0 |
 | Level 26 to Act 3 | 30 + gear | + **Lingering Illusion** once gear Spirit reaches 60 | – |
-| Level 40 (PoB code) | 60 quests + 12 amulet + 35 body = **107** | Herald of Thunder, Lingering Illusion, **Wind Dancer** (90) | 17 |
+| Level 40 (PoB code) | 60 quests + 12 amulet + 35 body = **107** | Herald of Thunder, Lingering Illusion, **Wind Dancer** (90), +10 for Clarity I on Wind Dancer | 7 |
 | Endgame, with Grace (PoB code) | 100 quests + 115 body = **215** | **Cast on Critical** (100) with Profane Ritual, Herald of Thunder (30), **Elemental Conflux** (54), **Attrition** (30) | 1 |
 
 | Option | Verdict |
@@ -156,10 +156,25 @@ A skill gem's tier equals the Uncut Skill Gem level it needs, and each gem level
 | Skill | Level | Supports |
 |---|---|---|
 | Falling Thunder | 10 | Concentrated Area, Heavy Projectiles II, Elemental Focus, Elemental Armament II, Lightning Attunement |
-| Storm Wave | 10 | Magnified Area I |
-| Siphoning Strike, Killing Palm, Frost Bomb | 10 | – |
-| Herald of Thunder, Lingering Illusion, Wind Dancer | 10 | – (Spirit) |
+| Storm Wave | 10 | Magnified Area I, Shock, Amplification |
+| Siphoning Strike | 10 | Charge Profusion I |
+| Killing Palm | 10 | Charge Profusion I, Soul Drain |
+| Frost Bomb | 10 | Potent Exposure, Prolonged Duration I |
+| Lingering Illusion | 10 | Charge Profusion I |
+| Wind Dancer | 10 | Clarity I (+10 Spirit) |
+| Herald of Thunder | 10 | – |
 | Unbound Avatar | from the ascendancy | – |
+
+**Utility skills get supports for their job, not their damage** (poe2db text; all drop by level 40):
+- **Storm Wave** is the Shock applier: **Shock** (100% more Shock chance) and **Amplification** (30% stronger Shocks).
+  Shock feeds Siphoning Strike, Unbound Avatar's Fury and every lightning hit.
+- **Siphoning Strike, Killing Palm, Lingering Illusion** make Power Charges: **Charge Profusion I** gives each a 30%
+  chance of an extra one, and Falling Thunder spends them for 30% more damage each.
+- **Killing Palm** also gets **Soul Drain**: 12% of max Mana back over 4 s when it Culls (it's an execute).
+- **Frost Bomb** is for Exposure on bosses: **Potent Exposure** (30% stronger) and **Prolonged Duration I** (30% longer).
+- **Wind Dancer** gets **Clarity I** (30% more Mana Regeneration) for the 10 Spirit you had spare.
+In PoB this is +6% Falling Thunder mapping, +4% on bosses (Shock and Exposure), and the mana gap goes from −6/s to −1/s.
+The Power Charge supports don't show in PoB, which assumes full charges.
 
 ### Passive tree (51 points: 39 from levels + 12 from quests)
 
@@ -198,16 +213,16 @@ There's no jewel socket on the level 40 tree. The first jewels come at endgame.
 
 | | Mapping | Boss |
 |---|---|---|
-| Falling Thunder DPS | 11,648 | 7,895 |
-| while Unbound | 17,067 | 11,439 |
+| Falling Thunder DPS | 12,399 | 8,229 |
+| while Unbound | 18,193 | 11,939 |
 
 - **Life** 1,120, **ES** 210, **EHP** 3,484. **Resistances** 75/75/75, Chaos 0.
-- **Attributes:** Str 47/5, Dex 66/65, Int 66/65. **Spirit** 107, 17 left.
+- **Attributes:** Str 47/10, Dex 66/65, Int 66/65. **Spirit** 107, 7 left.
 - PoB counts only the quest rewards a level 40 character has (no Lythara Spirit, no later Life/Mana rewards).
-- **Mana:** Falling Thunder used non-stop costs 40/s against 34/s recovered, so 63 s from full.
+- **Mana:** Falling Thunder used non-stop costs 40/s against 39/s recovered, so over 4 minutes from full.
   - In the real loop you also use Storm Wave and Siphoning Strike, and drink the mana flask.
   - Conservative Casting and the Mana Cost Efficiency nodes are in the tree for this. They cost 3.5% damage and halved the gap.
-  - **Non-stop option:** Heavy Projectiles II → **Mana Leech** (tier 2) gives +26/s to spare, but −13% damage.
+  - **Non-stop option:** Heavy Projectiles II → **Mana Leech** (tier 2) gives about +26/s to spare, but −13% damage. You barely need it now.
 
 ## Endgame (level 90, maps)
 
@@ -223,8 +238,8 @@ There's no jewel socket on the level 40 tree. The first jewels come at endgame.
 |---|---|
 | Whirling Assault | Mana Leech, Efficiency II, Soul Drain, Garukhan's Resolve, Rakiata's Flow |
 | Falling Thunder | Culmination II, Concentrated Area, Elemental Focus, Elemental Armament II, Close Combat II |
-| Charged Staff | Prolonged Duration II, Blinding Potency, Blazing Critical, Innervate, Esh's Radiance |
-| Mantra of Destruction | Prolonged Duration II, Mobility, Charge Profusion II, Chaos Mastery, Ailith's Chimes |
+| Charged Staff | Prolonged Duration II, Perpetual Charge, Heightened Charges, Innervate, Esh's Radiance |
+| Mantra of Destruction | Prolonged Duration II, Tireless, Charge Profusion II, Chaos Mastery, Ailith's Chimes |
 | Flicker Strike | Hit and Run, Concentrated Area, Close Combat I, Elemental Armament II, Elemental Focus |
 | Cast on Critical + Profane Ritual | Overabundance II, Charge Profusion II, Energy Retention, Boundless Energy II |
 | Herald of Thunder (gem level 16) | Magnified Area II, Elemental Armament II, Lightning Mastery, Elemental Focus, Oisin's Oath |
@@ -234,6 +249,12 @@ There's no jewel socket on the level 40 tree. The first jewels come at endgame.
 | Unbound Avatar | from the ascendancy |
 
 Herald of Thunder stays at gem level 16: at level 20 it needs 157 Dex.
+
+**Charged Staff and Mantra, by role:** Charged Staff spends all your Power Charges for its buff, so it gets
+**Perpetual Charge** (25% chance to keep them but still get the buff) and **Heightened Charges** (25% chance the buff
+counts double). They replace Blinding Potency and Blazing Critical; PoB shows the swap as +2.6% spin and +2.3% slam, so nothing is lost. Mantra of
+Destruction Empowers your next attack, so **Tireless** (25% chance an Empowered attack doesn't use it up, so two
+Falling Thunders get it) replaces Mobility, which did nothing for a skill you can already use while moving.
 
 The support search rerun on the new tree changed Falling Thunder: Nova Projectiles → Concentrated Area,
 Ricochet II → Elemental Focus, and Close Combat I → Close Combat II. That's **+69%** slam damage.
@@ -326,8 +347,8 @@ gear used top-tier rolls everywhere, and two of its mods can't exist in 1.0:
 
 | | Mapping | Boss | While Unbound (mapping / boss) |
 |---|---|---|---|
-| Whirling Assault | 25,323 | 54,340 | 35,645 / 77,814 |
-| Falling Thunder | 269,366 | 325,018 | 398,242 / 478,355 |
+| Whirling Assault | 25,969 | 55,810 | 36,614 / 80,020 |
+| Falling Thunder | 275,528 | 332,313 | 407,486 / 489,295 |
 
 Boss numbers assume the boss has been near you for 30 seconds (Attrition).
 
@@ -336,11 +357,11 @@ Boss numbers assume the boss has been near you for 30 seconds (Attrition).
 - **Attributes:** Str 54/51, Dex 123/116, Int 158/157. **Spirit** 215, 1 left.
 - **Mana:** the spin costs 78/s.
   - **Bosses:** you recover 72/s, which lasts long fights.
-  - **Mapping:** you recover 63/s. That's **47 s of non-stop spinning from full mana**, before Melting Maelstrom and the charms.
+  - **Mapping:** you recover 62/s. That's **46 s of non-stop spinning from full mana**, before Melting Maelstrom and the charms.
   - The sustain search's next fix (a Mana Cost Efficiency node instead of an Evasion/ES node) costs 4.6% EHP for +6/s. It isn't taken.
 
 Spin damage is lower than the old guide's (78k boss). That's because the tree is now within the 113-point budget and the gear
-uses rolls that exist in 1.0. While Unbound, the spin is back to 78k. The slam is higher than before (325k vs 257k on bosses).
+uses rolls that exist in 1.0. While Unbound, the spin is 80k, above the old 78k. The slam is higher than before (332k vs 257k on bosses).
 EHP is lower than the old guide's (14.5k vs 19.3k) because the old body armour, amulet and gloves had mods above the 1.0 maximum.
 
 ## If you can't get the uniques
