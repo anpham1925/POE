@@ -148,8 +148,8 @@ Herald of Thunder at gem level 15 needs exactly 113 Dex, which the endgame gear 
 |---|---|---|
 | Cyclone | 10 | Elemental Armament II, Immolate, Deliberation |
 | Blade Conduit | 9 | Magnified Area I |
-| Gladiator's Prowess | 9 | – |
-| Combat Frenzy | 8 | – |
+| Gladiator's Prowess | 9 | Perpetual Charge, Eroding Sands |
+| Combat Frenzy | 8 | Charge Profusion I, Lunar Bombardment |
 | Herald of Thunder | 8 | – |
 | Arctic Cyclone | 2 (from Shiversting) | Freeze, Elemental Penetration, Embitter |
 | Flamewalker | 9 (from Birth of Fury) | – |
@@ -168,6 +168,22 @@ support on Freeze buildup per second (cold damage per hit × hits per second × 
 - **Embitter** (tier 2): +55% while you stand on Shocked or Ignited Ground (the ground's bonus becomes cold).
   Off the ground it adds about nothing, so tap Arctic Cyclone on your grounds.
 All three drop from area level 16, so put them in as soon as you find them.
+
+**Combat Frenzy and Gladiator's Prowess** don't deal the damage; they make and spend the Frenzy Charges that put you
+in both stances. PoB assumes charges are always there, so it can't value these. They were picked by what they do
+for that loop (poe2db text):
+- Combat Frenzy, **Charge Profusion I** (tier 1): 30% chance to get an extra Frenzy Charge. Combat Frenzy only fires
+  once every 6–7 s, so this is the only way to get more charges per trigger.
+- Combat Frenzy, **Lunar Bombardment** (tier 2): each Frenzy Charge you gain makes your next attack call down a Moonbeam.
+- Gladiator's Prowess, **Perpetual Charge** (tier 1): 25% chance to keep the Frenzy Charge but still get both stances.
+- Gladiator's Prowess, **Eroding Sands** (tier 1): its sand disks Break Armour, so Cyclone's physical hits do more.
+- Both cost no extra Spirit. Most other Combat Frenzy supports add 10–40 Spirit, and the build has none spare.
+- Not used on Prowess: Hit and Run (needs you to move first), Expanse and Hourglass (add a long cooldown),
+  Sandstorm (makes you take physical damage over time).
+
+**Every support adds +5 to one attribute requirement** (poe2db "Support Requirements"). The Int ones here are
+Freeze, Elemental Penetration, Embitter, Lunar Bombardment, Perpetual Charge and Magnified Area I, so the build needs
+30 Int at level 40. Two attribute nodes are set to Int for that.
 
 ## Leveling plan (levels 1–40)
 
@@ -199,8 +215,8 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 | 10 | **Herald of Thunder** (tier 4, 30 Spirit from the King in the Mists, needs 21 Dex at gem level 1) |
 | Area level 16 | Tier 2 supports: **Elemental Armament II**; for Arctic Cyclone **Freeze**, **Elemental Penetration**, **Embitter** |
 | 22 | **Cyclone** (tier 7), which becomes the main skill: Elemental Armament II, Cold Attunement, Rapid Attacks I |
-| 26 | **Combat Frenzy** (tier 8, needs 48 Dex, 30 Spirit). It replaces Herald of Thunder until Ignagduk's +30 Spirit (Act 3, Azak Bog) |
-| 31 | **Blade Conduit**, **Gladiator's Prowess** (tier 9) and a pair of one-handed swords for weapon set 2 |
+| 26 | **Combat Frenzy** (tier 8, needs 48 Dex, 30 Spirit). It replaces Herald of Thunder until Ignagduk's +30 Spirit (Act 3, Azak Bog). Supports: Charge Profusion I, Lunar Bombardment |
+| 31 | **Blade Conduit**, **Gladiator's Prowess** (tier 9) and a pair of one-handed swords for weapon set 2. Prowess supports: Perpetual Charge, Eroding Sands |
 | 33 | **Birth of Fury** (needs 45 Str): Flamewalker, and the full loop |
 | Area level 33 | Tier 3: **Immolate** replaces Cold Attunement, **Deliberation** replaces Rapid Attacks I |
 | Area level 45 | Tier 4: **Hit and Run** replaces Elemental Armament II (+20%) |
@@ -266,9 +282,9 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 With the 4 ascendancy points (Attack Speed is the only one PoB adds damage for; Conduit, Arcs and Manifold
 Master's third set are not simulated).
 
-- **Life** 1,430, **Armour** 1,201, **EHP** 5,047 (only the quest rewards you have by level 40).
+- **Life** 1,418, **Armour** 1,201, **EHP** 5,005 (only the quest rewards you have by level 40).
 - **Resistances** Fire, Cold and Lightning 75% (capped); Chaos 0%.
-- **Attributes:** Str 117/57, Dex 51/46, Int 20/20 (Elemental Penetration needs 5 Int on Arctic Cyclone). **Spirit** 60: Combat Frenzy + Herald of Thunder, 0 left.
+- **Attributes:** Str 111/57, Dex 46/46, Int 31/30 (supports add to the Int requirement; see Gems). **Spirit** 60: Combat Frenzy + Herald of Thunder, 0 left.
 - **Mana:** Cyclone costs 25/s and you recover 32/s (mostly mana regeneration from the rings and amulet), so it
   runs **non-stop**. Without the gear's mana regeneration it ran dry in about 27 seconds.
 
@@ -297,7 +313,7 @@ Duelist start. Points were added one at a time, each time taking the best damage
 The level 40 tree drops Colossal Weapon, Curved Weapon, Electrocute Buildup ×2 and Lightning Damage for the
 socket path, which keeps the point total the same. With the jewel in the socket, Cyclone gains 10% on
 bosses and 3% while mapping, and Life goes up slightly.
-Attribute nodes: 3 on **Dex** and the rest on **Str**. Dex is needed for Combat Frenzy (48 Dex).
+Attribute nodes: 7 on **Str**, 2 on **Dex**, 2 on **Int**. Dex is needed for Combat Frenzy (48 Dex) and Int for the supports (30).
 The exact tree is in the PoB code.
 
 ## Jewel
@@ -470,8 +486,8 @@ Lightning Strikes, Deadly Current and Armour and Evasion to the 4 campaign point
 |---|---|---|
 | Cyclone | 20 / 20% | Hit and Run, Immolate, Deliberation |
 | Blade Conduit | 20 / 20% | Magnified Area I |
-| Gladiator's Prowess | 20 / 20% | – |
-| Combat Frenzy | 12 | – |
+| Gladiator's Prowess | 20 / 20% | Perpetual Charge, Eroding Sands |
+| Combat Frenzy | 12 | Charge Profusion II, Lunar Bombardment |
 | Herald of Thunder | 15 / 20% | – |
 | Attrition | 20 / 20% | – |
 | Arctic Cyclone | 2 (from Shiversting) | Embitter, Freeze, Hit and Run |
@@ -565,7 +581,7 @@ Boss assumes the boss has been in your Presence for 30 seconds (Attrition: 15% m
 
 - **Life** 2,607, **Armour** 5,289, **EHP** 16,191.
 - **Resistances:** Fire, Cold and Lightning 75%; Chaos 51%.
-- **Attributes:** Str 136/116, Dex 113/108, Int 20/5. **Spirit:** 100: Combat Frenzy, Herald of Thunder, Attrition; 10 left.
+- **Attributes:** Str 136/116, Dex 108/108, Int 26/25 (one attribute node on Int for the supports). **Spirit:** 100: Combat Frenzy, Herald of Thunder, Attrition; 10 left.
 - **Mana:** Cyclone costs 82/s.
   - Recovery is 90/s while mapping and 110/s on bosses, from mana regeneration plus mana leech on the weapon and gloves.
   - So it runs **non-stop**, with +8/s to spare at worst.
