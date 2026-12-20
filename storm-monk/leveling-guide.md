@@ -219,6 +219,43 @@ Herald of Thunder stays at gem level 16: at level 20 it needs 157 Dex.
 The support search rerun on the new tree changed Falling Thunder: Nova Projectiles → Concentrated Area,
 Ricochet II → Elemental Focus, and Close Combat I → Close Combat II. That's **+69%** slam damage.
 
+### Endgame rotation
+
+**What each button does (poe2db):**
+
+| Skill | Role |
+|---|---|
+| **Whirling Assault** | Main attack. Every spin hit builds Combo for Falling Thunder (Culmination II, up to 10 Combo, 4% more damage each) and for Mantra of Destruction (needs 8). |
+| **Falling Thunder** | The big slam. Spends all Combo, and spends Power Charges to fire extra lightning projectiles. |
+| **Mantra of Destruction** | At 8 Combo, use it to Empower your **next** quarterstaff attack (58–69% of damage as extra Chaos). Save it for Falling Thunder, not the spin. |
+| **Charged Staff** | Spends **all** Power Charges for a buff: added Lightning and a shockwave on every quarterstaff attack, 6 s per charge. Reusing it while active extends it. |
+| **Unbound Avatar** | At 100 Unbound Fury (filled by Shock and Chill), 8–10 s of 50% more elemental damage. |
+| **Flicker Strike** | Getting around: teleport to an enemy. It also spends Power Charges for extra strikes, so use it with none if you want to keep them. |
+| **Cast on Critical** + Profane Ritual | No button. Your crits fill it; it marks a corpse, and each finished ritual gives a **Power Charge**. This is the endgame Power Charge source. |
+| Herald of Thunder, Elemental Conflux, Attrition | No button. Always on. |
+
+Three skills spend Power Charges (Charged Staff, Falling Thunder, Flicker Strike). Charged Staff is the one to keep up:
+its buff adds damage to every spin and slam.
+
+**Mapping:**
+1. Flicker Strike or walk into the pack.
+2. Spin with Whirling Assault. Profane Ritual fills your Power Charges from corpses as you kill.
+3. When Charged Staff's buff is about to end, recast it at full Power Charges.
+4. On rares, or when Falling Thunder's Combo is full: Mantra of Destruction (if ready), then Falling Thunder.
+5. Press Unbound Avatar whenever it lights up; mapping fills it fast.
+
+**Bosses:**
+1. Open with Charged Staff if you came in with Power Charges.
+2. Spin until Falling Thunder has 10 Combo (and Mantra has its 8).
+3. When Unbound Avatar is ready: **Unbound Avatar → Mantra of Destruction → Falling Thunder.** Then spin again and fit a
+   second Falling Thunder (or two) inside the 8–10 s Unbound window.
+4. While Unbound Avatar recharges, keep spinning and recast Charged Staff when it's about to end.
+5. Attrition grows the longer the boss is near you, so stay in melee range: at 30 s in, it's +14%.
+
+**Watch out:** Profane Ritual needs corpses. On a boss with no adds, Power Charges come slowly. Keep the ones you have
+for Charged Staff, and use Flicker Strike to move, not to attack. PoB's numbers assume full Power Charges, so a bare
+boss arena will be lower than the table below.
+
 ### Passive tree (113 points)
 
 **The old tree was over budget.** It spent 135 points; even a level 100 character only has 123 (99 from levels
