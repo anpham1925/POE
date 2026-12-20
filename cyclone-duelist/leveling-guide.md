@@ -28,6 +28,7 @@ No Shiversting or Birth of Fury? See [If you can't get the uniques](#if-you-cant
 | **Blade Conduit** | A lightning nova that leaves Shocked Ground for 4 seconds (3 m radius). Works with one- or two-handed swords. |
 | **Gladiator's Prowess** | Needs dual swords. Consumes a Frenzy Charge to automatically enter **both** Blood and Sand Stance. |
 | **Combat Frenzy** (Spirit buff, 30 Spirit) | Gives a Frenzy Charge when you Freeze, Electrocute or Pin an enemy, at most once every 6–7 seconds. Shiversting's Freeze buildup feeds it, and from endgame The Storm Lord's Electrocute does too. |
+| **Herald of Thunder** (30 Spirit), **Attrition** (30 Spirit, endgame) | Lightning bolts after killing Shocked enemies; more damage against bosses the longer the fight. See [Spirit](#spirit-what-to-reserve-and-when). |
 | **Conduit of the Stormy Seas** (ascendancy skill, Act 2) | Throw a weapon to make an electrified Conduit. Stance projectiles passing through it, and (with Lightning Strikes) Cyclone spinning inside it, trigger Brinerot Arcs. |
 
 **Loop:** walk in with Flamewalker running (Ignited Ground) → Blade Conduit (Shocked Ground) → throw Conduit of
@@ -44,7 +45,7 @@ PoE2 lets you bind each skill to a weapon set, so the swap is part of the rotati
 | 1 | Shiversting (two-handed sword) | Cyclone, Arctic Cyclone, Blade Conduit |
 | 2 | Two one-handed swords (any base, e.g. Broadsword) | Gladiator's Prowess |
 | 3 (Manifold Master, Act 3) | A spare sword to throw (any base, e.g. Broadsword) | Conduit of the Stormy Seas |
-| any | – | Combat Frenzy, Flamewalker (both are Persistent buffs) |
+| any | – | Combat Frenzy, Herald of Thunder, Flamewalker (Persistent buffs) |
 
 Before Manifold Master (Act 2 to Act 3), bind Conduit to weapon set 2. You won't have Gladiator's Prowess yet, so
 nothing else needs those swords.
@@ -89,6 +90,58 @@ PoB was only used to check that nothing breaks.
 | Mutewind (Tempest of the Snowy Peaks) | – | – | Built around projectiles copied through a Tempest and Slams. It fits Cyclone less well. |
 | **Knight:** Honourbound + Kalguuran Standard + Lead the Crusade | −7.5% | −4.2% | Honourbound's Waves of Justice also trigger from Strikes, so this is the strongest alternative. But Knight has no third weapon set, so Shiversting and Arctic Cyclone can't stay in the build. Use it if you drop Shiversting (see "If you can't get the uniques"). |
 
+## Spirit: what to reserve and when
+
+Spirit pays for Persistent buffs. In 1.0 a character without Spirit gear gets it only from three campaign quests:
+
+| When | Quest reward | Spirit total |
+|---|---|---|
+| Act 1, Freythorn: kill the King in the Mists | +30 Spirit | 30 |
+| Act 3, Azak Bog: kill Ignagduk | +30 Spirit | 60 |
+| Interlude 3, Kriar Village: Lythara | +40 Spirit | 100 |
+| Gear (optional): body armour or amulet prefix | +30 to +50 Spirit | |
+
+So a level 40 character has **60 Spirit**, not 100. PoB counts every quest reward as done by default. The level 40
+PoB code now turns off the rewards you can't have yet: Lythara's +40 Spirit, and the 5% Life and 5% Mana from later
+quests. That lowered level 40 Life from 1,502 to 1,430. Cyclone damage didn't change.
+
+### What to reserve at each stage
+
+| Stage | Spirit | Reserve | Left |
+|---|---|---|---|
+| Level 10 to 25 (after the King in the Mists) | 30 | **Herald of Thunder** | 0 |
+| Level 26 to Azak Bog | 30 | **Combat Frenzy** replaces Herald of Thunder: Gladiator's Prowess needs its Frenzy Charges | 0 |
+| After Ignagduk (Act 3) to Interlude 3 | 60 | Combat Frenzy + **Herald of Thunder** (level 40 PoB code) | 0 |
+| After Lythara (Interlude 3) and endgame | 100 | Combat Frenzy + Herald of Thunder + **Attrition** (endgame PoB code) | 10 |
+
+Every Spirit skill here needs only "any martial weapon", so each one stays active on all three weapon sets.
+
+### Every Spirit option, and why
+
+All obtainable 1.0 Spirit skills were added one at a time to both PoB builds, and each one's text was read on poe2db.
+PoB values almost none of them (heralds, banners, Scavenged Plating all show +0%). So the picks are based on what
+each skill does.
+
+| Skill (Spirit) | What it does | Verdict |
+|---|---|---|
+| **Combat Frenzy** (30) | Gives a Frenzy Charge when you Freeze, Electrocute or Pin. | **Core.** Gladiator's Prowess consumes the charge to enter both stances. |
+| **Herald of Thunder** (30) | Killing a Shocked enemy with an attack makes your next 2–3 attack hits release lightning bolts at nearby enemies. | **Taken.** Shocked Ground and The Storm Lord Shock everything, and Cyclone hits many times a second, so the bolts keep firing while clearing. It's also the "thunder" look. Not simulated in PoB. |
+| **Attrition** (30) | Up to 59% more hit damage against Rares and Uniques the longer they've been in your Presence (1% per 2 s), and Culling Strike after 31–39 s. | **Taken at endgame, for bosses.** PoB, boss fight 30 s in: boss Cyclone 113,213 → **131,224 (+15.9%)**; mapping unchanged. At level 40 it measured +8% but Herald of Thunder clears faster, so it waits for the third quest. |
+| Herald of Ash (30) | Overkilling enemies makes a fire explosion that Ignites nearby enemies. | Good alternative to Herald of Thunder, fitting the fire half. Needs 126 Str at gem level 17 (you have 136). Take it as a fourth Spirit skill if you find Spirit gear. |
+| Overwhelming Presence (30) | Enemies in your Presence have less Stun and Elemental Ailment threshold. | Helps Freeze/Electrocute/Shock, but needs up to 157 Str at level 20. A low gem level is an option instead of Attrition for mapping. |
+| Scavenged Plating (30) | Armour and Thorns from fully Breaking enemies' Armour. | Nothing in the build breaks Armour. |
+| Wind Dancer (30) | Evasion stages, Gale Force when hit. | The build uses Armour, not Evasion. |
+| War, Defiance and Dread Banner (30) | Banners you place at full Glory. | They need Glory and another button. Too much in a rotation that already uses 3 weapon sets. |
+| Herald of Ice, Blood, Plague (30) | Shatter, Bleed or Poison explosions. | No Shatter outside Arctic Cyclone, and no Bleed or Poison. Herald of Ice also needs Int. |
+| Berserk (30) | Stronger Rage. | No Rage source. |
+| Elemental Conflux (60) | 53–59% more damage of a random element. | PoB +11.9%, but needs 103+ Int (you have 20). |
+| Trinity (100) | Affinity-based elemental damage. | All the Spirit, plus 57+ Int. |
+| Magma Barrier, Iron Ward | Shield block / stored-damage nova. | Magma Barrier needs a shield; Iron Ward wants a button press. |
+
+**More Spirit at endgame.** A body armour or amulet can roll +30 to +50 Spirit as a prefix. It costs a Life or
+damage prefix, but pays for a fourth skill: Herald of Ash.
+Herald of Thunder at gem level 15 needs exactly 113 Dex, which the endgame gear gives. If you lose Dex, drop it a gem level.
+
 ## Gems and supports (level 40)
 
 | Skill | Gem level | Supports |
@@ -97,6 +150,7 @@ PoB was only used to check that nothing breaks.
 | Blade Conduit | 9 | Magnified Area I |
 | Gladiator's Prowess | 9 | – |
 | Combat Frenzy | 8 | – |
+| Herald of Thunder | 8 | – |
 | Arctic Cyclone | 2 (from Shiversting) | – |
 | Flamewalker | 9 (from Birth of Fury) | – |
 
@@ -119,10 +173,11 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 | Act 2 trial | **Master at Arms**: Attack Speed → **Lessons in War: Brinerot** (Conduit of the Stormy Seas, bound to weapon set 2) |
 | Act 3 trial | **Passive Points → Manifold Master** (weapon set 3; move Conduit there with a spare sword) |
 | 5 | **Shiversting**: Arctic Cyclone (costs no mana) |
+| 10 | **Herald of Thunder** (tier 4, 30 Spirit from the King in the Mists, needs 21 Dex at gem level 1) |
 | 6 | **Immolate**, **Deliberation** supports (tier 3) |
 | 10 | **Hit and Run** support (tier 4) |
 | 22 | **Cyclone** (tier 7), which becomes the main skill |
-| 26 | **Combat Frenzy** (tier 8, needs 48 Dex, 30 Spirit) |
+| 26 | **Combat Frenzy** (tier 8, needs 48 Dex, 30 Spirit). It replaces Herald of Thunder until Ignagduk's +30 Spirit (Act 3, Azak Bog) |
 | 31 | **Blade Conduit**, **Gladiator's Prowess** (tier 9) and a pair of one-handed swords for weapon set 2 |
 | 33 | **Birth of Fury** (needs 45 Str): Flamewalker, and the full loop |
 
@@ -178,10 +233,10 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 With the 4 ascendancy points (Attack Speed is the only one PoB adds damage for; Conduit, Arcs and Manifold
 Master's third set are not simulated).
 
-- **Life** 1,502, **Armour** 1,201, **EHP** 5,301.
+- **Life** 1,430, **Armour** 1,201, **EHP** 5,047 (only the quest rewards you have by level 40).
 - **Resistances** Fire, Cold and Lightning 75% (capped); Chaos 0%.
-- **Attributes:** Str 117/57, Dex 51/46, Int 20/5. **Spirit** 70 left after Combat Frenzy.
-- **Mana:** Cyclone costs 21/s and you recover 32/s (mostly mana regeneration from the rings and amulet), so it
+- **Attributes:** Str 117/57, Dex 51/46, Int 20/5. **Spirit** 60: Combat Frenzy + Herald of Thunder, 0 left.
+- **Mana:** Cyclone costs 21/s and you recover 31/s (mostly mana regeneration from the rings and amulet), so it
   runs **non-stop**. Without the gear's mana regeneration it ran dry in about 27 seconds.
 
 Without the gear (uniques, jewel and flasks only), Cyclone did 961 mapping / 765 boss with 758 Life and
@@ -308,6 +363,7 @@ It passes every check: attributes, Spirit, 75% resistances, and Cyclone's mana p
   doesn't scale to maps.
 - **Gems to level 20 with 20% quality.** Combat Frenzy stays at **gem level 12**. At level 20 it needs 157 Dex;
   level 12 needs 82, which the gear covers. Its effect doesn't scale with level in PoB, so nothing is lost there.
+- **Spirit 100** after Lythara (Interlude 3): add **Attrition**. See [Spirit](#spirit-what-to-reserve-and-when).
 - **The tree grows to 113 points** (level 90 + campaign quest points). It now has 3 jewel sockets.
 
 ### Weapon sets (endgame)
@@ -317,7 +373,7 @@ It passes every check: attributes, Spirit, 75% resistances, and Cyclone's mana p
 | 1 | Rare **Balanced Longsword** (two-handed) | Cyclone, Blade Conduit |
 | 2 | Two one-handed swords (any base) | Gladiator's Prowess |
 | 3 (from Manifold Master) | **Shiversting** | Arctic Cyclone, then Conduit of the Stormy Seas (throws Shiversting) |
-| any | – | Combat Frenzy, Flamewalker |
+| any | – | Combat Frenzy, Herald of Thunder, Attrition, Flamewalker |
 
 **Loop:**
 1. Walk in with Flamewalker running (Ignited Ground).
@@ -342,6 +398,8 @@ Lightning Strikes, Conviction and Deadly Current to the 4 campaign points.
 | Blade Conduit | 20 / 20% | Magnified Area I |
 | Gladiator's Prowess | 20 / 20% | – |
 | Combat Frenzy | 12 | – |
+| Herald of Thunder | 15 / 20% | – |
+| Attrition | 20 / 20% | – |
 | Arctic Cyclone | 2 (from Shiversting) | – |
 | Flamewalker | 9 (from Birth of Fury) | – |
 | Conduit of the Stormy Seas | from the ascendancy | – |
@@ -427,11 +485,13 @@ Cyclone is on set 1. Birth of Fury still blocks Flammability, so no Ignite charm
 
 | | Mapping | Boss |
 |---|---|---|
-| Cyclone DPS | 93,203 | 113,213 |
+| Cyclone DPS | 93,203 | 131,224 |
+
+Boss assumes the boss has been in your Presence for 30 seconds (Attrition: 15% more). Without Attrition it's 113,213.
 
 - **Life** 2,607, **Armour** 4,987, **EHP** 15,653.
 - **Resistances:** Fire, Cold and Lightning 75%; Chaos 51%.
-- **Attributes:** Str 136/116, Dex 113/82, Int 20/5. **Spirit:** 70 left.
+- **Attributes:** Str 136/116, Dex 113/108, Int 20/5. **Spirit:** 100: Combat Frenzy, Herald of Thunder, Attrition; 10 left.
 - **Mana:** Cyclone costs 82/s.
   - Recovery is 90/s while mapping and 99/s on bosses, from mana regeneration plus mana leech on the weapon and gloves.
   - So it runs **non-stop**, with +8/s to spare at worst.
