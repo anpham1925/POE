@@ -69,14 +69,14 @@ Gear can add more: an amulet or body armour can roll +30 to +50 Spirit, and a So
 *(The old guide said "Act 5, The Blighted, +40 Spirit". That's wrong for 1.0: the +40 is Lythara in Interlude 3.)*
 
 Once you take **Lead me through Grace...**, gear can't give you Spirit any more. Instead you get +1 Spirit per 8 energy
-shield and per 20 evasion on your body armour. The endgame body armour gives **136 Spirit** this way.
+shield and per 20 evasion on your body armour. The endgame body armour gives **115 Spirit** this way.
 
 | Stage | Spirit | Reserve | Left |
 |---|---|---|---|
 | Level 10 (King in the Mists) | 30 | **Herald of Thunder** | 0 |
 | Level 26 to Act 3 | 30 + gear | + **Lingering Illusion** once gear Spirit reaches 60 | – |
 | Level 40 (PoB code) | 60 quests + 12 amulet + 35 body = **107** | Herald of Thunder, Lingering Illusion, **Wind Dancer** (90) | 17 |
-| Endgame, with Grace (PoB code) | 100 quests + 136 body = **236** | **Cast on Critical** (100) with Profane Ritual, Herald of Thunder (30), **Elemental Conflux** (54), **Attrition** (30) | 22 |
+| Endgame, with Grace (PoB code) | 100 quests + 115 body = **215** | **Cast on Critical** (100) with Profane Ritual, Herald of Thunder (30), **Elemental Conflux** (54), **Attrition** (30) | 1 |
 
 | Option | Verdict |
 |---|---|
@@ -142,11 +142,11 @@ A skill gem's tier equals the Uncut Skill Gem level it needs, and each gem level
 | Herald of Thunder, Lingering Illusion, Wind Dancer | 10 | – (Spirit) |
 | Unbound Avatar | from the ascendancy | – |
 
-### Passive tree (45 points)
+### Passive tree (51 points: 39 from levels + 12 from quests)
 
 Notables: **Flow Like Water**, **Step Like Mist**, **Mindful Awareness**, **Moment of Truth**, **Essence of the Storm**,
 **Flow State**, **Concussive Attack**, **Blinding Strike**, **Dizzying Sweep**, **Conservative Casting**, plus Attack Damage,
-Attack Area and Critical Damage small nodes. The PoB code has the exact tree. Attribute nodes: enough Dex and Int
+Attack Area, Critical Damage, Lightning Damage ×2 and Elemental Damage small nodes. The PoB code has the exact tree. Attribute nodes: enough Dex and Int
 to reach 65 each (the level 10 gems need 65 of both).
 
 ### Gear (every slot, level 40 rares with mid rolls)
@@ -157,7 +157,7 @@ to reach 65 each (the level 10 gems need 65 of both).
 | Body | Scalper's Jacket | +70 Life, 48% increased Evasion and ES, **+35 Spirit**, Fire/Cold/Lightning 22% |
 | Helmet | Tribal Mask | +65 Life, 22% Critical Hit Chance, Fire/Cold 22%, +15 Int |
 | Gloves | Spiral Wraps | +60 Life, Adds 1 to 25 Lightning to Attacks, 9% Attack Speed, Lightning 22%, +15 Dex |
-| Boots | Hunting Shoes | +60 Life, 25% Movement Speed, Fire/Cold/Lightning 22% |
+| Boots | Hunting Shoes | +60 Life, 20% Movement Speed, Fire/Cold/Lightning 22% |
 | Belt | Long Belt (2 charm slots) | +70 Life, +50 Mana, Fire/Cold/Lightning 22% |
 | Amulet | **Solar Amulet** (+12 Spirit implicit) | +65 Life, 22% Critical Hit Chance, 32% Mana Regeneration, +15 Dex, +15 Int |
 | Ring 1 | Prismatic Ring | +60 Life, Adds 1 to 20 Lightning to Attacks, 25% Mana Regeneration, Cold/Lightning 22% |
@@ -179,11 +179,11 @@ There's no jewel socket on the level 40 tree. The first jewels come at endgame.
 
 | | Mapping | Boss |
 |---|---|---|
-| Falling Thunder DPS | 10,654 | 7,246 |
-| while Unbound | 15,577 | 10,465 |
+| Falling Thunder DPS | 11,880 | 8,053 |
+| while Unbound | 17,410 | 11,669 |
 
-- **Life** 1,100, **ES** 210, **EHP** 3,428. **Resistances** 75/75/75, Chaos 0.
-- **Attributes:** Str 37/5, Dex 66/65, Int 66/65. **Spirit** 107, 17 left.
+- **Life** 1,120, **ES** 210, **EHP** 3,484. **Resistances** 75/75/75, Chaos 0.
+- **Attributes:** Str 47/5, Dex 66/65, Int 66/65. **Spirit** 107, 17 left.
 - PoB counts only the quest rewards a level 40 character has (no Lythara Spirit, no later Life/Mana rewards).
 - **Mana:** Falling Thunder used non-stop costs 50/s against 34/s recovered, so 25 s from full.
   - In the real loop you also use Storm Wave and Siphoning Strike, and drink the mana flask.
@@ -195,7 +195,7 @@ There's no jewel socket on the level 40 tree. The first jewels come at endgame.
 ### What changes from level 40
 - **Whirling Assault** is the main skill and **Falling Thunder** the finisher (Culmination II builds Combo from your spin hits, so spin, then slam).
 - The **last 4 ascendancy points**: Sunder my Enemies and Lead me through Grace.
-- **Spirit 236** pays for Cast on Critical, Elemental Conflux and Attrition (see Spirit).
+- **Spirit 215** pays for Cast on Critical, Elemental Conflux and Attrition (see Spirit).
 - Lineage supports (endgame drops) go into the main skills. See the fallback below if you don't have them.
 
 ### Gems (endgame)
@@ -248,13 +248,13 @@ gear used top-tier rolls everywhere, and two of its mods can't exist in 1.0:
 |---|---|---|
 | Weapon | Bladed Quarterstaff | 160% increased Physical Damage, Adds 13 to 231 Lightning, 110% increased Elemental Damage with Attacks, +4 to Level of all Melee Skills, +21% Critical Damage Bonus. Runes: 2× 40% increased Elemental Damage with Attacks, 1× Gain 5% of Damage as Extra Damage of all Elements |
 | Helmet | Ancestral Tiara | +49 Life, +63 ES, 84% increased ES, 31% Critical Hit Chance, Fire 40%, Lightning 45%; runes: +22% Fire Resistance, 18% increased Armour, Evasion and ES |
-| Body | Sleek Jacket | +146 Evasion, +57 ES, 140% increased Evasion and ES, Cold 35%, Lightning 35%; runes: 3× 18% increased Armour, Evasion and ES |
-| Gloves | Polished Bracers | Adds 13 to 20 Fire and 3 to 59 Lightning to Attacks, Adds 5 to 12 Physical to Attacks, +2 to Level of all Melee Skills, 29% Critical Damage Bonus, 8% Attack Speed |
+| Body | Sleek Jacket | +146 Evasion, +46 ES, 105% increased Evasion and ES, Cold 35%, Lightning 35%; runes: 3× 18% increased Armour, Evasion and ES |
+| Gloves | Polished Bracers | Adds 13 to 20 Fire and 3 to 59 Lightning to Attacks, Adds 5 to 12 Physical to Attacks, +2 to Level of all Melee Skills, 27% Critical Hit Chance, 8% Attack Speed |
 | Boots | Sekhema Sandals | 91% increased ES, 35% Movement Speed, Chaos 27%; rune: +22% Fire Resistance |
 | Belt | **Ingenuity** (unique) | 2 charm slots, 20–30% increased bonuses from each ring |
-| Amulet | Pearlescent Amulet | anointed **Efficient Casting**; +22 all Attributes, 16% all Elemental Resistances, 45% increased maximum ES, 30% Global Defences |
+| Amulet | Pearlescent Amulet | anointed **Efficient Casting**; +22 all Attributes, 16% all Elemental Resistances, 45% increased maximum ES, +70 maximum ES |
 | Ring 1 | Breach Ring | Adds 22 to 34 Fire and 18 to 28 Cold to Attacks, Adds 1 to 6 Lightning to Attacks, Cold 40%, 14% all Elemental, 6.5% Physical Attack Damage leeched as Mana |
-| Ring 2 | Breach Ring | Adds 16 to 26 Fire and 15 to 27 Physical to Attacks, 14% all Elemental, Chaos 23%, 19% Rarity |
+| Ring 2 | Breach Ring | Adds 16 to 26 Fire and 15 to 27 Physical to Attacks, 14% all Elemental, Chaos 23%, 16% Rarity |
 
 ### Flasks and charms (endgame)
 
@@ -270,21 +270,22 @@ gear used top-tier rolls everywhere, and two of its mods can't exist in 1.0:
 
 | | Mapping | Boss | While Unbound (mapping / boss) |
 |---|---|---|---|
-| Whirling Assault | 23,402 | 50,232 | 32,951 / 71,948 |
-| Falling Thunder | 254,509 | 299,761 | 376,294 / 441,003 |
+| Whirling Assault | 25,323 | 54,340 | 35,645 / 77,814 |
+| Falling Thunder | 269,366 | 325,018 | 398,242 / 478,355 |
 
 Boss numbers assume the boss has been near you for 30 seconds (Attrition).
 
-- **Life** 1,337, **ES** 3,878, **Evasion** 5,636, **EHP** 17,405.
+- **Life** 1,337, **ES** 3,384, **Evasion** 4,582, **EHP** 14,483.
 - **Resistances** 75/75/75, Chaos 55.
-- **Attributes:** Str 54/51, Dex 123/116, Int 158/157. **Spirit** 236, 22 left.
+- **Attributes:** Str 54/51, Dex 123/116, Int 158/157. **Spirit** 215, 1 left.
 - **Mana:** the spin costs 78/s.
-  - **Bosses:** you recover 71/s, which lasts long fights.
-  - **Mapping:** you recover 61/s. That's **42 s of non-stop spinning from full mana**, before Melting Maelstrom and the charms.
+  - **Bosses:** you recover 72/s, which lasts long fights.
+  - **Mapping:** you recover 63/s. That's **47 s of non-stop spinning from full mana**, before Melting Maelstrom and the charms.
   - The sustain search's next fix (a Mana Cost Efficiency node instead of an Evasion/ES node) costs 4.6% EHP for +6/s. It isn't taken.
 
 Spin damage is lower than the old guide's (78k boss). That's because the tree is now within the 113-point budget and the gear
-uses realistic rolls. While Unbound, the spin is back to 72k. The slam is higher than before (300k vs 257k on bosses).
+uses rolls that exist in 1.0. While Unbound, the spin is back to 78k. The slam is higher than before (325k vs 257k on bosses).
+EHP is lower than the old guide's (14.5k vs 19.3k) because the old body armour, amulet and gloves had mods above the 1.0 maximum.
 
 ## If you can't get the uniques
 

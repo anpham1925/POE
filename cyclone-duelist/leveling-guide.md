@@ -57,9 +57,9 @@ PoE2 gives 8 ascendancy points, two at a time:
 | When | Points | Take |
 |---|---|---|
 | **Act 2:** Trial of the Sekhemas (this is where you choose Master at Arms) | 1–2 | **Attack Speed → Lessons in War: Brinerot.** This grants **Conduit of the Stormy Seas**. |
-| **Act 3:** Trial of Chaos | 3–4 | **Passive Points → Manifold Master.** This adds a third weapon set. |
+| **Act 3:** Trial of Chaos | 3–4 | **Passive Points → Manifold Master.** This adds a third weapon set, and a **free Weapon Mastery: Conviction** (no point needed). |
 | Endgame trials (around level 60–65) | 5–6 | **The Storm Lord**, **Lightning Strikes** |
-| Endgame trials (around level 75) | 7–8 | **Weapon Mastery: Conviction**, **Deadly Current** |
+| Endgame trials (around level 75) | 7–8 | **Deadly Current**, **Armour and Evasion** (the small node next to the start, +3.4% EHP) |
 
 The level 40 PoB code has points 1–4. The endgame code has all 8.
 
@@ -72,7 +72,7 @@ The level 40 PoB code has points 1–4. The endgame code has all 8.
 | **The Storm Lord** | Lightning damage from Hits builds **Electrocution** (instead of Shock chance), and **targets you Electrocute are Shocked**. | Combat Frenzy gives a Frenzy Charge on **Electrocute**, so Cyclone's lightning (Shocked Ground, weapon lightning) now feeds Gladiator's Prowess by itself. Enemies get Shocked even away from Shocked Ground. |
 | **Deadly Current** | Brinerot Arc Chains +1 time; the Conduit creates **two** Conduits. | More Arcs per spin. |
 | **Manifold Master** | Gain an additional **Weapon Set**; 20% lower attribute requirements on martial weapons; 6 passive points become weapon-set points. | Conduit throws the weapon of the set it's bound to, and you can't attack with it until it's recalled. A third set holds the weapon you throw, so neither Cyclone's sword nor the Gladiator's Prowess pair is ever thrown. |
-| **Weapon Mastery: Conviction** | **Physical Damage with Hits is Lucky.** | The one big damage node PoB can measure. |
+| **Weapon Mastery: Conviction** (free from Manifold Master) | **Physical Damage with Hits is Lucky.** | The one big damage node PoB can measure (+4.4% Cyclone at level 40). It costs no point: Manifold Master gives one free Weapon Mastery per weapon set. The free masteries for sets 2 and 3 aren't modelled. Pinpoint (20% cooldown recovery) on set 3 should help the Conduit's 6 s cooldown, but that's untested. |
 | Attack Speed, Passive Points | 4% Attack Speed; +1 passive point | Path nodes |
 
 ### Why this branch and not another
@@ -171,7 +171,7 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 |---|---|
 | 1 | **Charged Slash** (tier 1), any sword. Supports: Elemental Armament I, Magnified Area I (tier 1) |
 | Act 2 trial | **Master at Arms**: Attack Speed → **Lessons in War: Brinerot** (Conduit of the Stormy Seas, bound to weapon set 2) |
-| Act 3 trial | **Passive Points → Manifold Master** (weapon set 3; move Conduit there with a spare sword) |
+| Act 3 trial | **Passive Points → Manifold Master** (weapon set 3; move Conduit there with a spare sword) + free **Weapon Mastery: Conviction** |
 | 5 | **Shiversting**: Arctic Cyclone (costs no mana) |
 | 10 | **Herald of Thunder** (tier 4, 30 Spirit from the King in the Mists, needs 21 Dex at gem level 1) |
 | 6 | **Immolate**, **Deliberation** supports (tier 3) |
@@ -215,10 +215,11 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
   - Two cheap one-handed swords on **weapon set 2**, with **Gladiator's Prowess** bound to that set.
 - At level 33, equip **Birth of Fury** (Flamewalker gives Ignited Ground).
 - The rotation is in "How it works" above.
-- **Passives** to 45 points (level 40):
+- **Passives** to 51 points (level 40: 39 from levels + 12 from quests):
   - **Attack Damage and Accuracy → Unexpected Finesse**.
   - **Incendiary** (Flammability Magnitude, Fire Damage).
   - **Attack Speed**.
+  - **Sand in the Eyes**, **Quick Sand**, more Attack Speed and Physical Damage nodes (the last 6 points).
   - **All Attributes ×2 → Polymathy → Reduced Attribute Requirements → Jewel Socket**: see "Jewel".
 - At level 40, refund **Colossal Weapon, Curved Weapon**, both **Electrocute Buildup** nodes and **Lightning Damage** to pay for the jewel socket. Before you have the jewel, keep them.
 - The level 40 build is the PoB code.
@@ -227,7 +228,7 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 
 | | Mapping | Boss |
 |---|---|---|
-| Cyclone DPS | 1,553 | 1,275 |
+| Cyclone DPS | 1,894 | 1,597 |
 | Arctic Cyclone DPS | 503 | 383 |
 
 With the 4 ascendancy points (Attack Speed is the only one PoB adds damage for; Conduit, Arcs and Manifold
@@ -236,7 +237,7 @@ Master's third set are not simulated).
 - **Life** 1,430, **Armour** 1,201, **EHP** 5,047 (only the quest rewards you have by level 40).
 - **Resistances** Fire, Cold and Lightning 75% (capped); Chaos 0%.
 - **Attributes:** Str 117/57, Dex 51/46, Int 20/5. **Spirit** 60: Combat Frenzy + Herald of Thunder, 0 left.
-- **Mana:** Cyclone costs 21/s and you recover 31/s (mostly mana regeneration from the rings and amulet), so it
+- **Mana:** Cyclone costs 21/s and you recover 32/s (mostly mana regeneration from the rings and amulet), so it
   runs **non-stop**. Without the gear's mana regeneration it ran dry in about 27 seconds.
 
 Without the gear (uniques, jewel and flasks only), Cyclone did 961 mapping / 765 boss with 758 Life and
@@ -249,7 +250,7 @@ numbers above assume:
 
 Without the grounds, expect noticeably less. PoB also ignores the stance waves and disks entirely.
 
-## Passive order (45 points, level 40)
+## Passive order (51 points, level 40)
 
 Duelist start. Points were added one at a time, each time taking the best damage or defence gain per point:
 
@@ -259,6 +260,7 @@ Duelist start. Points were added one at a time, each time taking the best damage
 4. **Curved Weapon**, Attack Damage and Accuracy, Attack Damage with a nearby Ally → **Unexpected Finesse**
 5. All Attributes ×2 → **Polymathy** → Reduced Attribute Requirements → **Jewel Socket**
 6. **Incendiary** (with Flammability Magnitude and Fire Damage) → Attack Speed
+7. **Sand in the Eyes** + Attack Speed ×2, **Quick Sand**, Physical Damage ×2 (points 46–51)
 
 The level 40 tree drops Colossal Weapon, Curved Weapon, Electrocute Buildup ×2 and Lightning Damage for the
 socket path, which keeps the point total the same. With the jewel in the socket, Cyclone gains 10% on
@@ -355,7 +357,7 @@ It passes every check: attributes, Spirit, 75% resistances, and Cyclone's mana p
 
 ### What changes from level 40
 
-- **The last 4 ascendancy points:** The Storm Lord, Lightning Strikes, Conviction and Deadly Current (see
+- **The last 4 ascendancy points:** The Storm Lord, Lightning Strikes, Deadly Current and Armour and Evasion (see
   [Ascendancy](#ascendancy-master-at-arms-brinerot-branch)).
 - **Shiversting moves to weapon set 3.** It's used for Arctic Cyclone's Freeze, and it's the weapon you throw as
   the Conduit. Weapon set 1 gets a real endgame two-handed sword.
@@ -388,7 +390,7 @@ Each skill switches to its own weapon set automatically.
 ### Ascendancy (endgame)
 
 All 8 points: see [Ascendancy](#ascendancy-master-at-arms-brinerot-branch) near the top. Endgame adds The Storm Lord,
-Lightning Strikes, Conviction and Deadly Current to the 4 campaign points.
+Lightning Strikes, Deadly Current and Armour and Evasion to the 4 campaign points. Conviction is free from Manifold Master.
 
 ### Gems (endgame)
 
@@ -451,7 +453,7 @@ All rares assume item level 82, with each mod at the middle of its range:
 | Body | Rare **Warlord Cuirass** (+15–25% of Armour also applies to Elemental Damage) | +180–199 Life, 39–42% increased Armour / +42–49 Life, Fire, Cold and Chaos Resistance |
 | Gloves | Rare **Massive Mitts** | +120–139 Life, Adds 10–15 to 18–26 Physical to Attacks, **Leech 8–8.9% of Physical Attack Damage as Mana**, Cold and Lightning Resistance |
 | Boots | **Birth of Fury** | Flamewalker, Life, Fire Resistance |
-| Belt | Rare **Heavy Belt** (Has 2 Charm Slots, increased Stun Threshold) | +140–159 Life, +1 Charm Slot, Fire, Cold and Lightning Resistance |
+| Belt | Rare **Heavy Belt** (Has 3 Charm Slots, increased Stun Threshold) | +140–159 Life, Fire, Cold and Lightning Resistance. Get one whose implicit rolled **3 Charm Slots** ("+1 Charm Slot" can't roll as a normal belt mod in 1.0) |
 | Amulet | Rare **Pearlescent Amulet** (+7–10% all Elemental Resistances) | +140–159 Life, **+3 to Level of all Melee Skills**, +28–30 Dex, 50–59% Mana Regeneration |
 | Ring 1 | Rare **Prismatic Ring** (+7–10% all Elemental Resistances) | +120–139 Life, Adds 10–15 to 18–26 Physical to Attacks, +28–30 Dex, Lightning Resistance, 50–59% Mana Regeneration |
 | Ring 2 | Rare **Prismatic Ring** | +120–139 Life, Adds 10–15 to 18–26 Physical to Attacks, Fire and Chaos Resistance, +28–30 Str |
@@ -460,7 +462,7 @@ Resistance mods are the +31–35% tier. Chaos Resistance mods are +13–19%.
 
 **Upgrade order from the level 40 gear:**
 1. **Weapon.** A rare two-handed sword with % Physical, flat Physical, Attack Speed and +Melee levels is most of the damage jump.
-2. **Ascendancy:** The Storm Lord and Lightning Strikes first (they make the idea work), then Conviction and Deadly Current.
+2. **Ascendancy:** The Storm Lord and Lightning Strikes first (they make the idea work), then Deadly Current and Armour and Evasion.
 3. **Amulet with +3 Melee levels**, and the Life/resistance rares as they drop.
 4. **Gloves with mana leech.** Only needed once the weapon's mana leech isn't enough on its own; see Mana below.
 5. Jewels.
@@ -489,11 +491,11 @@ Cyclone is on set 1. Birth of Fury still blocks Flammability, so no Ignite charm
 
 Boss assumes the boss has been in your Presence for 30 seconds (Attrition: 15% more). Without Attrition it's 113,213.
 
-- **Life** 2,607, **Armour** 4,987, **EHP** 15,653.
+- **Life** 2,607, **Armour** 5,289, **EHP** 16,191.
 - **Resistances:** Fire, Cold and Lightning 75%; Chaos 51%.
 - **Attributes:** Str 136/116, Dex 113/108, Int 20/5. **Spirit:** 100: Combat Frenzy, Herald of Thunder, Attrition; 10 left.
 - **Mana:** Cyclone costs 82/s.
-  - Recovery is 90/s while mapping and 99/s on bosses, from mana regeneration plus mana leech on the weapon and gloves.
+  - Recovery is 90/s while mapping and 110/s on bosses, from mana regeneration plus mana leech on the weapon and gloves.
   - So it runs **non-stop**, with +8/s to spare at worst.
 
 Cyclone uses the same ground assumptions as at level 40: enemies Shocked and Ignited, and 50% extra Lightning on Shocked Ground.
@@ -571,7 +573,10 @@ Ground + stances".
 - Throwing a weapon as the Conduit means that weapon set can't attack until you recall it. That's why it goes on set 3.
 - Endgame rares use mid rolls one or two tiers below the top. Your exact rolls will move the numbers; keep the
   checks (75% resistances, attribute requirements, mana) rather than the exact mods.
-- **Sand in the Eyes** (endgame tree) also applies Blind you inflict to you. This build has no Blind source, but if
+- **Sand in the Eyes** (level 40 and endgame tree) also applies Blind you inflict to you. This build has no Blind source, but if
   you add one, drop that node.
 - Swapping between 3 weapon sets in one rotation is clunky. If it bothers you, skip Arctic Cyclone and keep set 3
   only for the Conduit; at endgame The Storm Lord's Electrocute gives the Frenzy Charges.
+- **Weapon set points.** 24 of the passive points (from Act quests) are weapon set points: nodes bought with them only
+  work while that weapon set is out. Put them on weapon set 1 (Cyclone). PoB counts them as normal points, so its numbers
+  assume set 1 is out, which is true while you spin.
