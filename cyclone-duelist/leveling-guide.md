@@ -12,7 +12,7 @@ Building PoE2 v0.26.0. See "What changed from the original idea" below.
 
 **Path of Building:** the level 40 build is in [pob-code.txt](pob-code.txt).
 In PoB (PoE2 v0.26.0 or newer): Import/Export Build → Import from code → paste the file's contents.
-This is a starter snapshot (level 40, no ascendancy; the two uniques plus one jewel and two flasks). It is not an endgame build.
+The PoB code is the complete level 40 build: every gear slot, jewel, flasks and charms. No ascendancy points are spent. It is not an endgame build.
 
 ## How it works
 
@@ -120,14 +120,17 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 
 | | Mapping | Boss |
 |---|---|---|
-| Cyclone DPS | 961 | 765 |
-| Arctic Cyclone DPS | 334 | 249 |
+| Cyclone DPS | 1,511 | 1,240 |
+| Arctic Cyclone DPS | 503 | 383 |
 
-- **Life** 758, **EHP** 653, **Armour** 232.
-- **Resistances** Fire −25%, Cold −50%, Lightning −50%. These are the penalties from Acts 1–4 with no gear rolls; see "Gear".
-- **Attributes:** Str 78/43, Dex 51/46, Int 20/5. **Spirit** 70 left after Combat Frenzy.
-- **Mana:** Cyclone costs 21/s and you recover 12/s, so it runs out after about 27 seconds from full mana.
-  The mana flask covers the gap (see "Flasks"), and Arctic Cyclone costs no mana.
+- **Life** 1,502, **Armour** 1,201, **EHP** 5,301.
+- **Resistances** Fire, Cold and Lightning 75% (capped); Chaos 0%.
+- **Attributes:** Str 117/57, Dex 51/46, Int 20/5. **Spirit** 70 left after Combat Frenzy.
+- **Mana:** Cyclone costs 21/s and you recover 32/s (mostly mana regeneration from the rings and amulet), so it
+  runs **non-stop**. Without the gear's mana regeneration it ran dry in about 27 seconds.
+
+Without the gear (uniques, jewel and flasks only), Cyclone did 961 mapping / 765 boss with 758 Life and
+−25/−50/−50% resistances. The gear accounts for the jump.
 
 **Assumptions behind the Cyclone numbers.** PoB does not model Cyclone taking on a ground's element, so the
 numbers above assume:
@@ -179,25 +182,56 @@ Both are magic Gargantuan flasks (level 40). The mods are the best tiers availab
 | Flask 1 | Gargantuan Life Flask (710 Life over 5 s) | **Abundant**: 56–60% increased Amount Recovered; **of the Mixologist**: 21–23% reduced Charges per use |
 | Flask 2 | Gargantuan Mana Flask (185 Mana over 2 s) | Same two mods |
 
-- **Mana flask:** about 290 Mana per drink, and about 9 drinks from a full flask (10 charges ×0.78 per use, 75 charges).
-  Cyclone runs 9 Mana/s short, so each drink buys about 30 more seconds of spinning. A full flask covers several
-  minutes, and kills refill it.
-- **Life flask:** about 1,100 Life per drink, roughly 1.5 times your whole Life pool.
-- **Avoid "increased Mana Recovered" / "increased Life Recovered"** for now. In 1.0 these mods remove 15% of
-  the recovered amount from your other pool (Life for the mana flask, Mana for the life flask), and this build
-  is short on both.
-- **No charms yet:** this build has none at level 40. Shiversting already makes you immune to Freeze, and Birth
-  of Fury blocks Flammability.
+- **Mana flask:** about 290 Mana per drink before the belt's bonus, and about 9 drinks from a full flask (10 charges ×0.78 per use, 75 charges).
+  With the full gear Cyclone pays for itself, so the flask is for burst (Blade Conduit, Gladiator's Prowess) and
+  for gear swaps that drop mana regeneration.
+- **Life flask:** about 1,100 Life per drink, about 75% of your Life pool.
+- **Avoid "increased Mana Recovered" / "increased Life Recovered".** In 1.0 these mods remove 15% of
+  the recovered amount from your other pool (Life for the mana flask, Mana for the life flask).
 
-## Gear
+## Charms
 
-The build only fixes the two uniques. Everything else is open, in this order:
-1. **Resistances**, up to 75% before maps. This is the biggest weakness right now.
-2. Life and Armour on body armour, helmet and gloves.
-3. Mana regeneration or mana on hit, so Cyclone runs longer without the flask.
-4. Weapon set 2 swords: any one-handed swords. They only need to let you use Gladiator's Prowess.
+The belt has 2 charm slots (Linen Belts roll 1–3). PoB doesn't value immunities, so these were picked by what
+breaks the build:
+
+| Slot | Charm | Why | Mods |
+|---|---|---|---|
+| Charm 1 | **Stone Charm** (level 8) | Used when you are Stunned and makes you unstunnable for 3 s. A stun cancels Cyclone's channel, so this is the most important immunity for a melee spinner. | **Tidebound**: Recover 80–110 Mana when used; **of the Verdant**: gains 0.2 charges per second |
+| Charm 2 | **Grounding Charm** (level 32) | Used when you are Shocked and makes you immune to Shock. Shock makes you take more damage, and Lightning is this build's thinnest resistance margin early on. | Same mods |
+
+- With a 3rd charm slot: a **Silver Charm** (level 10), so slows don't drag your spin.
+- No Thawing Charm (Freeze) or Dousing Charm (Ignite) is needed: Shiversting already says "Cannot be Frozen",
+  and Birth of Fury blocks Flammability.
+- The Tidebound mana makes each charm use refill part of what Cyclone spends. Verdant keeps them charged between packs.
+
+## Gear (level 40, every slot)
+
+Uniques where the idea needs them, rares everywhere else.
+Rare mods use tiers available at item level 40 (ranges from the game data, cross-checked on poe2db); PoB uses the
+middle of each range. Resistance mods are the item level 36–38 tier: +21–25%.
+
+| Slot | Item | Mods |
+|---|---|---|
+| Weapon set 1 | **Shiversting** (unique Bastard Sword) | Grants Arctic Cyclone, added cold, Freeze buildup, mana leech, Cannot be Frozen |
+| Weapon set 2 | 2× **Broadsword** (white or magic, level 5) | Only there to enable Gladiator's Prowess |
+| Helmet | Rare **Warrior Greathelm** | +80–99 Life, +(99–127) Armour, Fire, Cold and Lightning Resistance |
+| Body | Rare **Vaal Cuirass** | +80–99 Life, 21–26% increased Armour, Fire, Cold and Lightning Resistance |
+| Gloves | Rare **Moulded Mitts** | +80–99 Life, Adds 4–6 to 8–11 Physical to Attacks, 11–13% Attack Speed, Cold and Lightning Resistance |
+| Boots | **Birth of Fury** (unique) | Flamewalker (Ignited Ground), Life, Fire Resistance |
+| Belt | Rare **Linen Belt** (2 charm slots, 30–40% increased Mana Recovery from Flasks) | +80–99 Life, +65–79 Mana, Fire, Cold and Lightning Resistance |
+| Amulet | Rare **Pearlescent Amulet** (+7–10% all Elemental Resistances) | +80–99 Life, +65–79 Mana, 30–39% Mana Regeneration, Fire Resistance, +17–20 Str |
+| Ring 1 | Rare **Prismatic Ring** (+7–10% all Elemental Resistances) | +80–99 Life, Adds 4–6 to 8–11 Physical to Attacks, Cold and Lightning Resistance, 18–22% Mana Regeneration |
+| Ring 2 | Rare **Prismatic Ring** | +80–99 Life, Adds 4–6 to 8–11 Physical to Attacks, 18–22% Mana Regeneration, 9–13 Life Regeneration/s, +17–20 Str |
+
+**What matters, in order, when your rolls differ:**
+1. **Resistances** at 75%. You need about +100% Fire and +125% Cold and Lightning on gear (the boots cover 25 Fire). The two
+   Prismatic Rings and the Pearlescent Amulet give 25% to all three from implicits alone.
+2. **Life** on every rare.
+3. **Mana Regeneration**. It is what makes Cyclone pay for itself (rings, amulet).
+4. Attack mods (flat physical on rings and gloves, Attack Speed on gloves).
 
 Shiversting is a level 5 unique and Birth of Fury a level 33 unique; both are low-level and usually cheap to buy.
+The helmet and body need 52 and 60 Str; the Str nodes and the amulet/ring Str cover that.
 
 ## What changed from the original idea
 
