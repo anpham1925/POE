@@ -1,4 +1,4 @@
-# Ground-Surfing Cyclone Duelist – Starter Guide
+# Ground-Surfing Cyclone Duelist – Leveling to Endgame Guide
 
 Path of Exile 2, patch 1.0 (Conquerors of Wraeclast).
 A cheap Cyclone setup that works from Act 4: two uniques create elemental ground, Cyclone spins through
@@ -10,9 +10,12 @@ Ground; Frenzy Charges with Gladiator's Prowess to activate both stances; 2 stan
 Cyclone." The pieces were checked against poe2db (patch 1.0.0c) and the build was tested in Path of
 Building PoE2 v0.26.0. See "What changed from the original idea" below.
 
-**Path of Building:** the level 40 build is in [pob-code.txt](pob-code.txt).
-In PoB (PoE2 v0.26.0 or newer): Import/Export Build → Import from code → paste the file's contents.
-The PoB code is the complete level 40 build: every gear slot, jewel, flasks and charms. No ascendancy points are spent. It is not an endgame build.
+**Path of Building** (PoE2 v0.26.0 or newer: Import/Export Build → Import from code → paste the file's contents):
+- [pob-code.txt](pob-code.txt): level 40, complete. Every gear slot, jewel, flasks and charms; no ascendancy yet.
+- [pob-code-endgame.txt](pob-code-endgame.txt): level 90 Master at Arms for maps, complete. Every gear slot, 3 jewels, flasks and 3 charms.
+  See [Endgame](#endgame-level-90-master-at-arms-maps).
+
+No Shiversting or Birth of Fury? See [If you can't get the uniques](#if-you-cant-get-the-uniques).
 
 ## How it works
 
@@ -233,6 +236,212 @@ middle of each range. Resistance mods are the item level 36–38 tier: +21–25%
 Shiversting is a level 5 unique and Birth of Fury a level 33 unique; both are low-level and usually cheap to buy.
 The helmet and body need 52 and 60 Str; the Str nodes and the amulet/ring Str cover that.
 
+## Endgame (level 90, Master at Arms, maps)
+
+**Path of Building:** [pob-code-endgame.txt](pob-code-endgame.txt). It's a complete level 90 build:
+- ascendancy and tree;
+- every gear slot;
+- 3 jewels;
+- flasks and 3 charms.
+
+It passes every check: attributes, Spirit, 75% resistances, and Cyclone's mana paid for while spinning non-stop.
+
+### What changes from level 40
+
+- **Master at Arms ascendancy.** Its **Manifold Master** node adds a **third weapon set**, which is exactly
+  what this idea needs. Weapon set 1 gets a real endgame two-handed sword. Shiversting moves to weapon set 3 and
+  is only there for Arctic Cyclone (Freeze buildup to feed Combat Frenzy).
+- **A rare Balanced Longsword replaces Shiversting as the main weapon.** Shiversting is a level 5 unique; its damage
+  doesn't scale to maps.
+- **Gems to level 20 with 20% quality.** Combat Frenzy stays at **gem level 12**. At level 20 it needs 157 Dex;
+  level 12 needs 82, which the gear covers. Its effect doesn't scale with level in PoB, so nothing is lost there.
+- **The tree grows to 113 points** (level 90 + campaign quest points). It now has 3 jewel sockets.
+
+### Weapon sets (endgame)
+
+| Weapon set | Weapons | Skills bound to it |
+|---|---|---|
+| 1 | Rare **Balanced Longsword** (two-handed) | Cyclone, Blade Conduit |
+| 2 | Two one-handed swords (any base) | Gladiator's Prowess |
+| 3 (from Manifold Master) | **Shiversting** | Arctic Cyclone |
+| any | – | Combat Frenzy, Flamewalker, Blades of the Blackguard |
+
+**Loop:**
+1. Walk in with Flamewalker running (Ignited Ground).
+2. Use Arctic Cyclone (set 3) briefly. Its Freeze gives a Frenzy Charge through Combat Frenzy.
+3. Use Blade Conduit (set 1) for Shocked Ground.
+4. Use Gladiator's Prowess (set 2) to enter both stances.
+5. Channel Cyclone (set 1) through the grounds.
+
+Each skill switches to its own weapon set automatically.
+
+### Ascendancy (8 points, in this order)
+
+| # | Node | Why |
+|---|---|---|
+| 1 | Passive Points | +1 passive point; the path to Manifold Master |
+| 2 | **Manifold Master** | Third weapon set (Shiversting); 20% lower attribute requirements on martial weapons |
+| 3 | **Weapon Mastery: Conviction** | **Physical Damage with Hits is Lucky.** The biggest damage node for this build. |
+| 4 | Attack Speed | 4% Attack Speed; on the way to nothing else, but cheap |
+| 5 | Armour and Evasion | Path |
+| 6 | **Formative Years** → Blackguard Training | Path; grants Blades of the Blackguard (not used in the rotation) |
+| 7 | Attack Damage | 15% Attack Damage |
+| 8 | **Traditions of Combat** → **Karui Artefacts** | **+200 maximum Life**, and Attacks gain Physical damage from their Life cost |
+
+Picking a culture (Karui) doesn't cost a point, so this is 8 points. Get Manifold Master and Conviction first.
+Skip the Warband / Lessons in War branch. It is built around thrown-weapon skills this build doesn't use.
+
+### Gems (endgame)
+
+| Skill | Gem level | Supports |
+|---|---|---|
+| Cyclone | 20 / 20% | Hit and Run, Immolate, Deliberation |
+| Blade Conduit | 20 / 20% | Magnified Area I |
+| Gladiator's Prowess | 20 / 20% | – |
+| Combat Frenzy | 12 | – |
+| Arctic Cyclone | 2 (from Shiversting) | – |
+| Flamewalker | 9 (from Birth of Fury) | – |
+
+The support search was rerun at level 90 over 231 obtainable supports. Its only suggestion was
+Immolate → Lightning Attunement for +1.7%. That was rejected: Immolate is the fire half of the idea.
+
+### Passive tree (113 points)
+
+The level 40 tree is kept: Guts and Glory, Untouchable, Overwhelm, Unexpected Finesse, Polymathy and Incendiary.
+Points 46–113 were added one at a time, best gain per point first. In rough order:
+1. **Curved Weapon**, **Sand in the Eyes** (+9% Attack Speed) and Attack Speed nodes
+2. Lightning Damage clusters → **Lightning Rod** (30% chance for Lightning Hits to be Lucky) → **Flash Storm** (15% Lightning penetration)
+3. **Forces of Nature** (15% Elemental penetration) → **Giantslayer** (+30% damage against Rares and Uniques)
+4. Electrocute Buildup → **Blurred Motion**
+5. **Swift Flight**, **Passthrough Rounds** and **Quick Sand**, each +20% Physical Damage (their projectile parts are mostly unused)
+6. Defence: **Backup Plan**, **Brush Off**, **Leather Bound Gauntlets** and Armour and Evasion nodes
+7. One extra Jewel Socket (23788), paid for by dropping Curved Weapon, which added nothing once the other nodes were in
+
+The exact tree, including which attribute nodes are Str or Dex, is in the PoB code.
+
+### Jewels (3 rare Emeralds)
+
+The same jewel in all three sockets (2491, 23788 and the level 40 socket 63132). Roll ranges are checked on poe2db.
+
+| Mod | Range |
+|---|---|
+| 10% increased Attack Damage | 8–12 |
+| 3% increased Attack Speed | 2–4 |
+| 13% increased Magnitude of Shock you inflict | 10–15 |
+| 15% increased Critical Damage Bonus | 12–18 |
+
+The jewels add +13.7% to Cyclone. A fourth socket was tested and rejected: it added only +2% more damage, cost 3% EHP,
+and needed 5 points through Two-Handed area nodes.
+
+### Gear (endgame, every slot)
+
+All rares assume item level 82, with each mod at the middle of its range:
+- **Ranges** are from the game data.
+- **Top tiers** are checked on poe2db for two-handed swords, belts, amulets, gloves, rings, charms, flasks and jewels.
+- **Lower tiers.** Most rolls are one or two tiers below the top, so the gear is good but not mirror-tier.
+
+| Slot | Item | Mods |
+|---|---|---|
+| Weapon set 1 | Rare **Balanced Longsword** (Parry) | 155–169% increased Physical Damage, Adds 34–51 to 58–86 Physical, Adds 1–15 to 219–275 Lightning, 23–25% Attack Speed, +4 to Level of all Melee Skills, Leeches 8–8.9% of Physical Damage as Mana |
+| Weapon set 2 | 2× one-handed sword | Only there to enable Gladiator's Prowess; any base |
+| Weapon set 3 | **Shiversting** | Arctic Cyclone, Freeze buildup, Cannot be Frozen (only while it's out) |
+| Helmet | Rare **Imperial Greathelm** | +140–159 Life, +76–95 Armour / 39–42% increased Armour, Cold, Lightning and Chaos Resistance |
+| Body | Rare **Warlord Cuirass** (+15–25% of Armour also applies to Elemental Damage) | +180–199 Life, 39–42% increased Armour / +42–49 Life, Fire, Cold and Chaos Resistance |
+| Gloves | Rare **Massive Mitts** | +120–139 Life, Adds 10–15 to 18–26 Physical to Attacks, **Leech 8–8.9% of Physical Attack Damage as Mana**, Cold and Lightning Resistance |
+| Boots | **Birth of Fury** | Flamewalker, Life, Fire Resistance |
+| Belt | Rare **Heavy Belt** (Has 2 Charm Slots, increased Stun Threshold) | +140–159 Life, +1 Charm Slot, Fire, Cold and Lightning Resistance |
+| Amulet | Rare **Pearlescent Amulet** (+7–10% all Elemental Resistances) | +140–159 Life, **+3 to Level of all Melee Skills**, +28–30 Dex, 50–59% Mana Regeneration |
+| Ring 1 | Rare **Prismatic Ring** (+7–10% all Elemental Resistances) | +120–139 Life, Adds 10–15 to 18–26 Physical to Attacks, +28–30 Dex, Lightning Resistance, 50–59% Mana Regeneration |
+| Ring 2 | Rare **Prismatic Ring** | +120–139 Life, Adds 10–15 to 18–26 Physical to Attacks, Fire and Chaos Resistance, +28–30 Str |
+
+Resistance mods are the +31–35% tier. Chaos Resistance mods are +13–19%.
+
+**Upgrade order from the level 40 gear:**
+1. **Weapon.** A rare two-handed sword with % Physical, flat Physical, Attack Speed and +Melee levels is most of the damage jump.
+2. **Ascendancy:** Manifold Master, then Conviction.
+3. **Amulet with +3 Melee levels**, and the Life/resistance rares as they drop.
+4. **Gloves with mana leech.** Only needed once the weapon's mana leech isn't enough on its own; see Mana below.
+5. Jewels.
+
+**Swap rule while gearing:** keep Fire, Cold and Lightning at 75%. In this set they reach 98/106/106 before
+the cap, so you can drop one resistance roll in a slot to take Dex, Str or Chaos Resistance. The set above already does this.
+
+### Flasks and charms (endgame)
+
+| Slot | Item | Mods |
+|---|---|---|
+| Flask 1 | **Ultimate Life Flask** | **Potent**: 71–75% increased Amount Recovered; **of the Brewer**: 27–29% reduced Charges per use |
+| Flask 2 | **Ultimate Mana Flask** | Same two mods |
+| Charm 1 | **Thawing Charm** (Freeze immunity) | **Raindancer's**: Recover 230–300 Mana when used; **of the Sylvan**: gains 0.25 charges per second |
+| Charm 2 | **Stone Charm** (Stun immunity; a stun breaks the spin) | Same mods |
+| Charm 3 | **Grounding Charm** (Shock immunity) | Same mods |
+
+The **Thawing Charm** is new at endgame. Shiversting's "Cannot be Frozen" only applies while weapon set 3 is out, and
+Cyclone is on set 1. Birth of Fury still blocks Flammability, so no Ignite charm is needed.
+
+### Numbers (Path of Building, level 90)
+
+| | Mapping | Boss |
+|---|---|---|
+| Cyclone DPS | 95,945 | 116,119 |
+
+- **Life** 2,817, **Armour** 5,289, **EHP** 17,495.
+- **Resistances:** Fire, Cold and Lightning 75%; Chaos 51%.
+- **Attributes:** Str 136/116, Dex 113/82, Int 20/5. **Spirit:** 70 left.
+- **Mana:** Cyclone costs 82/s.
+  - Recovery is 91/s while mapping and 101/s on bosses, from mana regeneration plus mana leech on the weapon and gloves.
+  - So it runs **non-stop**, with +9/s to spare at worst.
+
+Cyclone uses the same ground assumptions as at level 40: enemies Shocked and Ignited, and 50% extra Lightning on Shocked Ground.
+
+**How the mana was fixed.** Before the gloves had mana leech, the gap was −17/s. Options that were tested:
+
+| Change | Cyclone damage | Mana | Verdict |
+|---|---|---|---|
+| A Cyclone support → Efficiency II | −14% to −29% | non-stop | Rejected |
+| Mana leech mods on all 3 jewels (8 swaps) | −11% | still −2/s | Rejected |
+| **Gloves: Attack Speed → Leech 8.5% of Physical Attack Damage as Mana** | **−8.5%** | **+9/s, non-stop** | **Used** |
+
+If you'd rather keep the gloves' Attack Speed, Cyclone runs about 27 seconds from a full pool at −17/s. The mana
+flask and the Raindancer's charms cover the rest in maps.
+
+## If you can't get the uniques
+
+Both uniques are part of the idea, but neither is required for the build to work. Each was swapped out in PoB to
+see what you lose. Item names and skills were checked on poe2db.
+
+### No Shiversting
+
+| | What Shiversting gives | Replacement |
+|---|---|---|
+| Frenzy Charges | Freeze (through Arctic Cyclone and Freeze buildup) triggers Combat Frenzy | Add the **Electrocute** support (tier 2) to **Blade Conduit**. Combat Frenzy also triggers on Electrocute, and Blade Conduit's lightning builds it. |
+| Weapon (level 40) | A level 5 unique Bastard Sword | Any rare two-handed sword. Example: **Saw Blade** (level 37) with 85–109% increased Physical Damage, Adds 10–16 to 18–28 Physical, 17–19% Attack Speed, Leeches 6–6.9% of Physical Damage as Mana |
+| Weapon (endgame) | Weapon set 3 for Arctic Cyclone | Nothing. Leave set 3 empty. You don't need Manifold Master's third set, but keep the node for its other effects. |
+| Cannot be Frozen | Only while it's equipped | **Thawing Charm** (at level 40, it replaces the Grounding Charm) |
+
+**What changes in PoB (level 40):** Cyclone goes from 1,369 to **3,719** (+172%) with the rare Saw Blade; mana
+goes from +11/s to +22/s. All checks still pass. Shiversting's real value is Arctic Cyclone and its Freeze, which
+PoB doesn't count. So without it the build hits harder and loses only the cold, freezing part of the idea.
+At endgame Shiversting is already off the main weapon, so nothing changes there.
+
+**What you lose:** Arctic Cyclone's cold spin and the Freeze it causes. The build becomes fire and lightning only; cold only
+comes from cold damage on your gear.
+
+### No Birth of Fury
+
+| | What Birth of Fury gives | Replacement |
+|---|---|---|
+| Ignited Ground | **Flamewalker**, the only source in 1.0. poe2db lists no Flamewalker gem; its "Flamewalker" anoint is a different, passive effect. | None. Cyclone still has Shocked Ground from Blade Conduit, and **Immolate** keeps the fire damage and Ignites. |
+| Movement speed, Life, Fire Resistance | 20% Movement Speed, +50 Life, +25% Fire Resistance | Rare **Stone Greaves** (or any Str boots). Level 40: +80–99 Life, 20% Movement Speed, Armour, Fire and Cold Resistance. Endgame: +120–139 Life, 30% Movement Speed, Armour, Fire and Chaos Resistance |
+| Flammability immunity | Built in | **Dousing Charm** in a charm slot. At level 40 it replaces the Grounding Charm. At endgame it replaces the Grounding Charm, or the belt rolls 3+ slots. |
+
+**What changes in PoB:** Cyclone DPS stays the same. With Immolate on Cyclone, enemies still burn, so PoB's
+numbers don't depend on the ground. Rare boots give **+6% EHP** at level 40 and **+9% EHP** at endgame.
+
+**What you lose:** the Ignited Ground itself. That's the fire ground Cyclone absorbs, plus its spreading burn on packs.
+It's the "3 ground effects" part of the idea, and PoB can't value it. Without it, the build is "Cyclone + Shocked
+Ground + stances".
+
 ## What changed from the original idea
 
 - **Shiversting creates no Cold Ground in 1.0.** It grants Arctic Cyclone (50% of physical converted to
@@ -249,4 +458,10 @@ The helmet and body need 52 and 60 Str; the Str nodes and the amulet/ring Str co
   Flamewalker's ground are modelled only through the assumptions above, or not at all.
 - It is not confirmed whether stances persist through a weapon swap. Test this in game. If they don't, the
   build still works as Cyclone + grounds.
-- No ascendancy is included. The level 40 snapshot spends no ascendancy points.
+- The level 40 snapshot spends no ascendancy points; the endgame build uses Master at Arms.
+- Endgame rares use mid rolls one or two tiers below the top. Your exact rolls will move the numbers; keep the
+  checks (75% resistances, attribute requirements, mana) rather than the exact mods.
+- **Sand in the Eyes** (endgame tree) also applies Blind you inflict to you. This build has no Blind source, but if
+  you add one, drop that node.
+- Swapping between 3 weapon sets in one rotation is clunky. If it bothers you, skip Arctic Cyclone (set 3) and
+  use the Electrocute support on Blade Conduit for Frenzy Charges instead (see the fallback section).
