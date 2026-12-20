@@ -11,10 +11,11 @@ Cyclone." The pieces were checked against poe2db (patch 1.0.0c) and the build wa
 Building PoE2 v0.26.0. See "What changed from the original idea" below.
 
 **Path of Building** (PoE2 v0.26.0 or newer: Import/Export Build → Import from code → paste the file's contents):
-- [pob-code.txt](pob-code.txt): level 40, complete. Every gear slot, jewel, flasks and charms; no ascendancy yet.
+- [pob-code.txt](pob-code.txt): level 40, complete. 4 ascendancy points (Master at Arms), every gear slot, jewel, flasks and charms.
 - [pob-code-endgame.txt](pob-code-endgame.txt): level 90 Master at Arms for maps, complete. Every gear slot, 3 jewels, flasks and 3 charms.
   See [Endgame](#endgame-level-90-master-at-arms-maps).
 
+Ascendancy: **Master at Arms, Brinerot branch**. See [Ascendancy](#ascendancy-master-at-arms-brinerot-branch) for when to take each point and why.
 No Shiversting or Birth of Fury? See [If you can't get the uniques](#if-you-cant-get-the-uniques).
 
 ## How it works
@@ -26,11 +27,13 @@ No Shiversting or Birth of Fury? See [If you can't get the uniques](#if-you-cant
 | **Birth of Fury** (boots) | Grants **Flamewalker**: you leave Ignited Ground with every step. Ignites from it spread. |
 | **Blade Conduit** | A lightning nova that leaves Shocked Ground for 4 seconds (3 m radius). Works with one- or two-handed swords. |
 | **Gladiator's Prowess** | Needs dual swords. Consumes a Frenzy Charge to automatically enter **both** Blood and Sand Stance. |
-| **Combat Frenzy** (Spirit buff, 30 Spirit) | Gives a Frenzy Charge when you Freeze, Electrocute or Pin an enemy, at most once every 6–7 seconds. Shiversting's Freeze buildup feeds it. |
+| **Combat Frenzy** (Spirit buff, 30 Spirit) | Gives a Frenzy Charge when you Freeze, Electrocute or Pin an enemy, at most once every 6–7 seconds. Shiversting's Freeze buildup feeds it, and from endgame The Storm Lord's Electrocute does too. |
+| **Conduit of the Stormy Seas** (ascendancy skill, Act 2) | Throw a weapon to make an electrified Conduit. Stance projectiles passing through it, and (with Lightning Strikes) Cyclone spinning inside it, trigger Brinerot Arcs. |
 
-**Loop:** walk in with Flamewalker running (Ignited Ground) → Blade Conduit (Shocked Ground) → swap to weapon
-set 2 and tap Gladiator's Prowess (uses the Frenzy Charge, enters both stances) → swap back and channel
-Cyclone through the grounds.
+**Loop:** walk in with Flamewalker running (Ignited Ground) → Blade Conduit (Shocked Ground) → throw Conduit of
+the Stormy Seas onto the pack (set 3) → tap Gladiator's Prowess (set 2: uses the Frenzy Charge, enters both
+stances) → channel Cyclone (set 1) through the grounds and the Conduit. Each skill switches to its own weapon
+set automatically.
 
 ## Weapon sets
 
@@ -40,7 +43,51 @@ PoE2 lets you bind each skill to a weapon set, so the swap is part of the rotati
 |---|---|---|
 | 1 | Shiversting (two-handed sword) | Cyclone, Arctic Cyclone, Blade Conduit |
 | 2 | Two one-handed swords (any base, e.g. Broadsword) | Gladiator's Prowess |
+| 3 (Manifold Master, Act 3) | A spare sword to throw (any base, e.g. Broadsword) | Conduit of the Stormy Seas |
 | any | – | Combat Frenzy, Flamewalker (both are Persistent buffs) |
+
+Before Manifold Master (Act 2 to Act 3), bind Conduit to weapon set 2. You won't have Gladiator's Prowess yet, so
+nothing else needs those swords.
+
+## Ascendancy: Master at Arms, Brinerot branch
+
+PoE2 gives 8 ascendancy points, two at a time:
+
+| When | Points | Take |
+|---|---|---|
+| **Act 2:** Trial of the Sekhemas (this is where you choose Master at Arms) | 1–2 | **Attack Speed → Lessons in War: Brinerot.** This grants **Conduit of the Stormy Seas**. |
+| **Act 3:** Trial of Chaos | 3–4 | **Passive Points → Manifold Master.** This adds a third weapon set. |
+| Endgame trials (around level 60–65) | 5–6 | **The Storm Lord**, **Lightning Strikes** |
+| Endgame trials (around level 75) | 7–8 | **Weapon Mastery: Conviction**, **Deadly Current** |
+
+The level 40 PoB code has points 1–4. The endgame code has all 8.
+
+### What each piece does for this build
+
+| Node | Text (poe2db, 1.0) | Why it fits the idea |
+|---|---|---|
+| **Lessons in War → Brinerot** | Grants **Conduit of the Stormy Seas**: hurl your weapon to create an electrified Conduit (lasts 30 s, 6 s cooldown, reuse to recall). Projectiles that pass through it Trigger **Brinerot Arcs**. | Cyclone started from Blood or Sand Stance throws out blood waves and sand disks, and the ones that pass through the Conduit set off Arcs. A lightning Conduit fits the "spin through elemental ground" idea. |
+| **Lightning Strikes** | The Conduit also Triggers a Brinerot Arc when you use a **Strike** within its radius. | **Cyclone is a Strike** (poe2db tags: Melee, Strike, Channelling). Spinning inside the Conduit's radius keeps triggering Arcs. |
+| **The Storm Lord** | Lightning damage from Hits builds **Electrocution** (instead of Shock chance), and **targets you Electrocute are Shocked**. | Combat Frenzy gives a Frenzy Charge on **Electrocute**, so Cyclone's lightning (Shocked Ground, weapon lightning) now feeds Gladiator's Prowess by itself. Enemies get Shocked even away from Shocked Ground. |
+| **Deadly Current** | Brinerot Arc Chains +1 time; the Conduit creates **two** Conduits. | More Arcs per spin. |
+| **Manifold Master** | Gain an additional **Weapon Set**; 20% lower attribute requirements on martial weapons; 6 passive points become weapon-set points. | Conduit throws the weapon of the set it's bound to, and you can't attack with it until it's recalled. A third set holds the weapon you throw, so neither Cyclone's sword nor the Gladiator's Prowess pair is ever thrown. |
+| **Weapon Mastery: Conviction** | **Physical Damage with Hits is Lucky.** | The one big damage node PoB can measure. |
+| Attack Speed, Passive Points | 4% Attack Speed; +1 passive point | Path nodes |
+
+### Why this branch and not another
+
+Every Duelist option was checked on poe2db and tested in PoB on the level 90 build. PoB **cannot simulate** most
+ascendancy skills: Brinerot Arcs, Lightning Strikes, The Storm Lord's Electrocute-to-Shock, Honourbound waves and
+Blood of the Arena's leech all show 0 damage or no effect. So the choice is based on what each one does.
+PoB was only used to check that nothing breaks.
+
+| Option (8 points) | Cyclone in PoB | EHP in PoB | Verdict |
+|---|---|---|---|
+| **Brinerot** (above) | −2.7% | −10.5% | **Used.** Every node works with Cyclone (Strike, stance projectiles, lightning → Frenzy). PoB shows a loss only because it counts none of it. |
+| Manifold Master + Conviction + Formative Years + Karui Artefacts (+200 Life) | baseline | baseline | The safe pick if you want numbers PoB can show. It adds nothing to the idea: Formative Years' skills don't fit (Blades of the Blackguard needs Slams; Sand of the Dunes needs Heavy Stuns). |
+| Redblade (Forge of the Molten One) | – | – | Its Flares need Strikes near a molten sphere, and its Slam eruptions are unused. It's fire, but it does less for Cyclone than Brinerot. |
+| Mutewind (Tempest of the Snowy Peaks) | – | – | Built around projectiles copied through a Tempest and Slams. It fits Cyclone less well. |
+| **Knight:** Honourbound + Kalguuran Standard + Lead the Crusade | −7.5% | −4.2% | Honourbound's Waves of Justice also trigger from Strikes, so this is the strongest alternative. But Knight has no third weapon set, so Shiversting and Arctic Cyclone can't stay in the build. Use it if you drop Shiversting (see "If you can't get the uniques"). |
 
 ## Gems and supports (level 40)
 
@@ -69,6 +116,8 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 | Level | Get |
 |---|---|
 | 1 | **Charged Slash** (tier 1), any sword. Supports: Elemental Armament I, Magnified Area I (tier 1) |
+| Act 2 trial | **Master at Arms**: Attack Speed → **Lessons in War: Brinerot** (Conduit of the Stormy Seas, bound to weapon set 2) |
+| Act 3 trial | **Passive Points → Manifold Master** (weapon set 3; move Conduit there with a spare sword) |
 | 5 | **Shiversting**: Arctic Cyclone (costs no mana) |
 | 6 | **Immolate**, **Deliberation** supports (tier 3) |
 | 10 | **Hit and Run** support (tier 4) |
@@ -123,8 +172,11 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 
 | | Mapping | Boss |
 |---|---|---|
-| Cyclone DPS | 1,511 | 1,240 |
+| Cyclone DPS | 1,553 | 1,275 |
 | Arctic Cyclone DPS | 503 | 383 |
+
+With the 4 ascendancy points (Attack Speed is the only one PoB adds damage for; Conduit, Arcs and Manifold
+Master's third set are not simulated).
 
 - **Life** 1,502, **Armour** 1,201, **EHP** 5,301.
 - **Resistances** Fire, Cold and Lightning 75% (capped); Chaos 0%.
@@ -248,9 +300,10 @@ It passes every check: attributes, Spirit, 75% resistances, and Cyclone's mana p
 
 ### What changes from level 40
 
-- **Master at Arms ascendancy.** Its **Manifold Master** node adds a **third weapon set**, which is exactly
-  what this idea needs. Weapon set 1 gets a real endgame two-handed sword. Shiversting moves to weapon set 3 and
-  is only there for Arctic Cyclone (Freeze buildup to feed Combat Frenzy).
+- **The last 4 ascendancy points:** The Storm Lord, Lightning Strikes, Conviction and Deadly Current (see
+  [Ascendancy](#ascendancy-master-at-arms-brinerot-branch)).
+- **Shiversting moves to weapon set 3.** It's used for Arctic Cyclone's Freeze, and it's the weapon you throw as
+  the Conduit. Weapon set 1 gets a real endgame two-handed sword.
 - **A rare Balanced Longsword replaces Shiversting as the main weapon.** Shiversting is a level 5 unique; its damage
   doesn't scale to maps.
 - **Gems to level 20 with 20% quality.** Combat Frenzy stays at **gem level 12**. At level 20 it needs 157 Dex;
@@ -263,33 +316,23 @@ It passes every check: attributes, Spirit, 75% resistances, and Cyclone's mana p
 |---|---|---|
 | 1 | Rare **Balanced Longsword** (two-handed) | Cyclone, Blade Conduit |
 | 2 | Two one-handed swords (any base) | Gladiator's Prowess |
-| 3 (from Manifold Master) | **Shiversting** | Arctic Cyclone |
-| any | – | Combat Frenzy, Flamewalker, Blades of the Blackguard |
+| 3 (from Manifold Master) | **Shiversting** | Arctic Cyclone, then Conduit of the Stormy Seas (throws Shiversting) |
+| any | – | Combat Frenzy, Flamewalker |
 
 **Loop:**
 1. Walk in with Flamewalker running (Ignited Ground).
-2. Use Arctic Cyclone (set 3) briefly. Its Freeze gives a Frenzy Charge through Combat Frenzy.
-3. Use Blade Conduit (set 1) for Shocked Ground.
+2. Use Arctic Cyclone (set 3) briefly. Its Freeze gives a Frenzy Charge through Combat Frenzy (The Storm Lord's Electrocute also gives them).
+3. Use Blade Conduit (set 1) for Shocked Ground, then throw Conduit of the Stormy Seas (set 3) onto the pack.
 4. Use Gladiator's Prowess (set 2) to enter both stances.
-5. Channel Cyclone (set 1) through the grounds.
+5. Channel Cyclone (set 1) through the grounds and inside the Conduit. Lightning Strikes fires Arcs while you spin.
+6. Reuse Conduit to recall Shiversting when you need Arctic Cyclone again.
 
 Each skill switches to its own weapon set automatically.
 
-### Ascendancy (8 points, in this order)
+### Ascendancy (endgame)
 
-| # | Node | Why |
-|---|---|---|
-| 1 | Passive Points | +1 passive point; the path to Manifold Master |
-| 2 | **Manifold Master** | Third weapon set (Shiversting); 20% lower attribute requirements on martial weapons |
-| 3 | **Weapon Mastery: Conviction** | **Physical Damage with Hits is Lucky.** The biggest damage node for this build. |
-| 4 | Attack Speed | 4% Attack Speed; on the way to nothing else, but cheap |
-| 5 | Armour and Evasion | Path |
-| 6 | **Formative Years** → Blackguard Training | Path; grants Blades of the Blackguard (not used in the rotation) |
-| 7 | Attack Damage | 15% Attack Damage |
-| 8 | **Traditions of Combat** → **Karui Artefacts** | **+200 maximum Life**, and Attacks gain Physical damage from their Life cost |
-
-Picking a culture (Karui) doesn't cost a point, so this is 8 points. Get Manifold Master and Conviction first.
-Skip the Warband / Lessons in War branch. It is built around thrown-weapon skills this build doesn't use.
+All 8 points: see [Ascendancy](#ascendancy-master-at-arms-brinerot-branch) near the top. Endgame adds The Storm Lord,
+Lightning Strikes, Conviction and Deadly Current to the 4 campaign points.
 
 ### Gems (endgame)
 
@@ -301,6 +344,7 @@ Skip the Warband / Lessons in War branch. It is built around thrown-weapon skill
 | Combat Frenzy | 12 | – |
 | Arctic Cyclone | 2 (from Shiversting) | – |
 | Flamewalker | 9 (from Birth of Fury) | – |
+| Conduit of the Stormy Seas | from the ascendancy | – |
 
 The support search was rerun at level 90 over 231 obtainable supports. Its only suggestion was
 Immolate → Lightning Attunement for +1.7%. That was rejected: Immolate is the fire half of the idea.
@@ -358,7 +402,7 @@ Resistance mods are the +31–35% tier. Chaos Resistance mods are +13–19%.
 
 **Upgrade order from the level 40 gear:**
 1. **Weapon.** A rare two-handed sword with % Physical, flat Physical, Attack Speed and +Melee levels is most of the damage jump.
-2. **Ascendancy:** Manifold Master, then Conviction.
+2. **Ascendancy:** The Storm Lord and Lightning Strikes first (they make the idea work), then Conviction and Deadly Current.
 3. **Amulet with +3 Melee levels**, and the Life/resistance rares as they drop.
 4. **Gloves with mana leech.** Only needed once the weapon's mana leech isn't enough on its own; see Mana below.
 5. Jewels.
@@ -383,16 +427,19 @@ Cyclone is on set 1. Birth of Fury still blocks Flammability, so no Ignite charm
 
 | | Mapping | Boss |
 |---|---|---|
-| Cyclone DPS | 95,945 | 116,119 |
+| Cyclone DPS | 93,203 | 113,213 |
 
-- **Life** 2,817, **Armour** 5,289, **EHP** 17,495.
+- **Life** 2,607, **Armour** 4,987, **EHP** 15,653.
 - **Resistances:** Fire, Cold and Lightning 75%; Chaos 51%.
 - **Attributes:** Str 136/116, Dex 113/82, Int 20/5. **Spirit:** 70 left.
 - **Mana:** Cyclone costs 82/s.
-  - Recovery is 91/s while mapping and 101/s on bosses, from mana regeneration plus mana leech on the weapon and gloves.
-  - So it runs **non-stop**, with +9/s to spare at worst.
+  - Recovery is 90/s while mapping and 99/s on bosses, from mana regeneration plus mana leech on the weapon and gloves.
+  - So it runs **non-stop**, with +8/s to spare at worst.
 
 Cyclone uses the same ground assumptions as at level 40: enemies Shocked and Ignited, and 50% extra Lightning on Shocked Ground.
+None of the Brinerot ascendancy is in these numbers: Brinerot Arcs, Lightning Strikes and The Storm Lord are not
+simulated by PoB. The PoB-measurable ascendancy (Karui Artefacts +200 Life route) would show 105,551 Cyclone and
+17,495 EHP. See [Ascendancy](#ascendancy-master-at-arms-brinerot-branch) for why the build takes Brinerot anyway.
 
 **How the mana was fixed.** Before the gloves had mana leech, the gap was −17/s. Options that were tested:
 
@@ -400,7 +447,7 @@ Cyclone uses the same ground assumptions as at level 40: enemies Shocked and Ign
 |---|---|---|---|
 | A Cyclone support → Efficiency II | −14% to −29% | non-stop | Rejected |
 | Mana leech mods on all 3 jewels (8 swaps) | −11% | still −2/s | Rejected |
-| **Gloves: Attack Speed → Leech 8.5% of Physical Attack Damage as Mana** | **−8.5%** | **+9/s, non-stop** | **Used** |
+| **Gloves: Attack Speed → Leech 8.5% of Physical Attack Damage as Mana** | **−8.5%** | **+8/s, non-stop** | **Used** |
 
 If you'd rather keep the gloves' Attack Speed, Cyclone runs about 27 seconds from a full pool at −17/s. The mana
 flask and the Raindancer's charms cover the rest in maps.
@@ -416,7 +463,7 @@ see what you lose. Item names and skills were checked on poe2db.
 |---|---|---|
 | Frenzy Charges | Freeze (through Arctic Cyclone and Freeze buildup) triggers Combat Frenzy | Add the **Electrocute** support (tier 2) to **Blade Conduit**. Combat Frenzy also triggers on Electrocute, and Blade Conduit's lightning builds it. |
 | Weapon (level 40) | A level 5 unique Bastard Sword | Any rare two-handed sword. Example: **Saw Blade** (level 37) with 85–109% increased Physical Damage, Adds 10–16 to 18–28 Physical, 17–19% Attack Speed, Leeches 6–6.9% of Physical Damage as Mana |
-| Weapon (endgame) | Weapon set 3 for Arctic Cyclone | Nothing. Leave set 3 empty. You don't need Manifold Master's third set, but keep the node for its other effects. |
+| Weapon (endgame) | Weapon set 3: Arctic Cyclone, and the weapon thrown as the Conduit | Any spare sword in set 3 to throw as the Conduit. The Storm Lord's Electrocute already feeds Combat Frenzy at endgame, so Freeze isn't needed there. |
 | Cannot be Frozen | Only while it's equipped | **Thawing Charm** (at level 40, it replaces the Grounding Charm) |
 
 **What changes in PoB (level 40):** Cyclone goes from 1,369 to **3,719** (+172%) with the rare Saw Blade; mana
@@ -458,10 +505,13 @@ Ground + stances".
   Flamewalker's ground are modelled only through the assumptions above, or not at all.
 - It is not confirmed whether stances persist through a weapon swap. Test this in game. If they don't, the
   build still works as Cyclone + grounds.
-- The level 40 snapshot spends no ascendancy points; the endgame build uses Master at Arms.
+- The level 40 code has 4 ascendancy points (Act 2 and Act 3 trials); the endgame code has all 8.
+- PoB does not simulate Conduit of the Stormy Seas, Brinerot Arcs, Lightning Strikes or The Storm Lord. Their value
+  is reasoned from the poe2db text, not measured. Check in game that Cyclone (a Strike) inside the Conduit triggers Arcs.
+- Throwing a weapon as the Conduit means that weapon set can't attack until you recall it. That's why it goes on set 3.
 - Endgame rares use mid rolls one or two tiers below the top. Your exact rolls will move the numbers; keep the
   checks (75% resistances, attribute requirements, mana) rather than the exact mods.
 - **Sand in the Eyes** (endgame tree) also applies Blind you inflict to you. This build has no Blind source, but if
   you add one, drop that node.
-- Swapping between 3 weapon sets in one rotation is clunky. If it bothers you, skip Arctic Cyclone (set 3) and
-  use the Electrocute support on Blade Conduit for Frenzy Charges instead (see the fallback section).
+- Swapping between 3 weapon sets in one rotation is clunky. If it bothers you, skip Arctic Cyclone and keep set 3
+  only for the Conduit; at endgame The Storm Lord's Electrocute gives the Frenzy Charges.
