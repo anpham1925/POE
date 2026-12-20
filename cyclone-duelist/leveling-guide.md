@@ -215,6 +215,13 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
   - Two cheap one-handed swords on **weapon set 2**, with **Gladiator's Prowess** bound to that set.
 - At level 33, equip **Birth of Fury** (Flamewalker gives Ignited Ground).
 - The rotation is in "How it works" above.
+- **Bosses at level 31–40:** the Frenzy Charge comes only from Freeze (Combat Frenzy), and bosses Freeze slowly.
+  1. Bring a Frenzy Charge from the last pack if you can, and open with Gladiator's Prowess (set 2) to enter both stances.
+  2. Throw the Conduit (set 3) where the boss stands, then Blade Conduit (set 1) next to it.
+  3. Channel Cyclone through the Shocked Ground and the Conduit; keep moving so Flamewalker lays Ignited Ground under you.
+  4. Recast Blade Conduit about every 4 s (Shocked Ground lasts 4 s). Tap Arctic Cyclone for a moment to build Freeze;
+     when a Frenzy Charge comes, use Prowess again.
+  5. When the Conduit has taken its 10 hits, use it again to recall the sword, then throw it again.
 - **Passives** to 51 points (level 40: 39 from levels + 12 from quests):
   - **Attack Damage and Accuracy → Unexpected Finesse**.
   - **Incendiary** (Flammability Magnitude, Fire Damage).
@@ -386,6 +393,46 @@ It passes every check: attributes, Spirit, 75% resistances, and Cyclone's mana p
 6. Reuse Conduit to recall Shiversting when you need Arctic Cyclone again.
 
 Each skill switches to its own weapon set automatically.
+
+### Boss rotation (endgame)
+
+**What each button does on a boss (poe2db):**
+
+| Skill (set) | Gives | Spends / limits |
+|---|---|---|
+| **Cyclone** (1) | The damage. Takes on the element of the ground it overlaps. Starting the channel from a stance sends blood waves and sand disks for the first few seconds. | Mana while channelled. |
+| **Blade Conduit** (1) | Lightning nova + **Shocked Ground for 4 s** (3 m). | Slows you by half while you use it. |
+| **Gladiator's Prowess** (2) | **Both stances** at once (and sand disks on use). Stance enhancements last 6 s. | Spends **1 Frenzy Charge**. Without one, it doesn't enter the stances for you. |
+| **Conduit of the Stormy Seas** (3) | A Conduit for 30 s. Striking it (Cyclone counts, with Lightning Strikes) and stance projectiles through it trigger **Brinerot Arcs**. | Breaks after **10 hits**. You can't attack with the thrown sword until you recall it. |
+| **Arctic Cyclone** (3) | Freeze buildup → Frenzy Charge. | Only while Shiversting is in your hand, not thrown. |
+| Flamewalker | Ignited Ground (6 s) where you **move**. | Stand still and it stops. |
+| Combat Frenzy | 1 Frenzy Charge per Freeze or Electrocute, **at most every 6–7 s**. | – |
+| Attrition | Up to 59% more hit damage the longer the boss is near you. | Stay in melee range. |
+| Herald of Thunder | Nothing on a lone boss: it needs kills of Shocked enemies. Works when the boss has adds. | – |
+
+At endgame **The Storm Lord** turns your lightning hits into Electrocute buildup, and Electrocute feeds Combat Frenzy.
+That makes the boss itself the Frenzy Charge source, so you don't need Arctic Cyclone on bosses.
+
+**Opener:**
+1. Arrive with a Frenzy Charge from the last pack if you can.
+2. Throw the **Conduit** (set 3) under the boss.
+3. **Blade Conduit** (set 1) next to it.
+4. **Gladiator's Prowess** (set 2): both stances.
+5. Channel **Cyclone** through the Shocked Ground and the Conduit. The first seconds send blood waves and sand disks
+   through the Conduit for extra Arcs.
+
+**Loop:**
+- **Every ~4 s:** Blade Conduit again (Shocked Ground ran out). Do it while the boss is in the old ground, not while
+  it's attacking you.
+- **Every ~6–7 s** (when Electrocute gives a Frenzy Charge): Prowess again, then restart the Cyclone channel so the
+  stance projectiles fly again.
+- **Keep moving** in a circle around the boss: Flamewalker only lays Ignited Ground while you move, and Cyclone already
+  carries you forward.
+- **When the Conduit breaks** (10 hits) or the boss leaves it: use it again to recall Shiversting, then throw it again.
+
+**What PoB's boss number (131k) assumes:** the boss is always Shocked and Ignited, you always stand on Shocked Ground
+(+50% as lightning), and the boss has been near you for 30 s (Attrition). Brinerot Arcs and the stance projectiles
+aren't counted. So the first seconds of a fight and any time off the grounds will be lower; Arcs add on top.
 
 ### Ascendancy (endgame)
 
