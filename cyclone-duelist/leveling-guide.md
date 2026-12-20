@@ -12,7 +12,7 @@ Building PoE2 v0.26.0. See "What changed from the original idea" below.
 
 **Path of Building:** the level 40 build is in [pob-code.txt](pob-code.txt).
 In PoB (PoE2 v0.26.0 or newer): Import/Export Build → Import from code → paste the file's contents.
-This is a starter snapshot (level 40, no ascendancy, only the two uniques). It is not an endgame build.
+This is a starter snapshot (level 40, no ascendancy; the two uniques plus one jewel and two flasks). It is not an endgame build.
 
 ## How it works
 
@@ -110,23 +110,24 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 - The rotation is in "How it works" above.
 - **Passives** to 45 points (level 40):
   - **Attack Damage and Accuracy → Unexpected Finesse**.
-  - **Electrocute Buildup, Lightning Damage**.
   - **Incendiary** (Flammability Magnitude, Fire Damage).
   - **Attack Speed**.
+  - **All Attributes ×2 → Polymathy → Reduced Attribute Requirements → Jewel Socket**: see "Jewel".
+- At level 40, refund **Colossal Weapon, Curved Weapon**, both **Electrocute Buildup** nodes and **Lightning Damage** to pay for the jewel socket. Before you have the jewel, keep them.
 - The level 40 build is the PoB code.
 
 ## Numbers (Path of Building, level 40)
 
 | | Mapping | Boss |
 |---|---|---|
-| Cyclone DPS | 932 | 698 |
-| Arctic Cyclone DPS | 326 | 232 |
+| Cyclone DPS | 961 | 765 |
+| Arctic Cyclone DPS | 334 | 249 |
 
-- **Life** 756, **EHP** 651, **Armour** 232.
+- **Life** 758, **EHP** 653, **Armour** 232.
 - **Resistances** Fire −25%, Cold −50%, Lightning −50%. These are the penalties from Acts 1–4 with no gear rolls; see "Gear".
-- **Attributes:** Str 77/45, Dex 52/48, Int 13/5. **Spirit** 70 left after Combat Frenzy.
-- **Mana:** Cyclone costs 21/s and you recover 11/s, so it runs out after about 23 seconds from full mana.
-  Arctic Cyclone costs no mana. Use it when you are low, or carry a mana flask.
+- **Attributes:** Str 78/43, Dex 51/46, Int 20/5. **Spirit** 70 left after Combat Frenzy.
+- **Mana:** Cyclone costs 21/s and you recover 12/s, so it runs out after about 27 seconds from full mana.
+  The mana flask covers the gap (see "Flasks"), and Arctic Cyclone costs no mana.
 
 **Assumptions behind the Cyclone numbers.** PoB does not model Cyclone taking on a ground's element, so the
 numbers above assume:
@@ -143,18 +144,57 @@ Duelist start. Points were added one at a time, each time taking the best damage
 2. Attack Speed ×3 → **Untouchable**
 3. Two-Handed Damage, attributes → **Colossal Weapon** → **Overwhelm**
 4. **Curved Weapon**, Attack Damage and Accuracy, Attack Damage with a nearby Ally → **Unexpected Finesse**
-5. Electrocute Buildup, Lightning Damage, All Attributes
-6. **Incendiary** (with Flammability Magnitude and Fire Damage) → Electrocute Buildup → Attack Speed
+5. All Attributes ×2 → **Polymathy** → Reduced Attribute Requirements → **Jewel Socket**
+6. **Incendiary** (with Flammability Magnitude and Fire Damage) → Attack Speed
 
+The level 40 tree drops Colossal Weapon, Curved Weapon, Electrocute Buildup ×2 and Lightning Damage for the
+socket path, which keeps the point total the same. With the jewel in the socket, Cyclone gains 10% on
+bosses and 3% while mapping, and Life goes up slightly.
 Attribute nodes: 3 on **Dex** and the rest on **Str**. Dex is needed for Combat Frenzy (48 Dex).
 The exact tree is in the PoB code.
+
+## Jewel
+
+One socket, reached through All Attributes → Polymathy → Reduced Attribute Requirements (the attributes help
+with Combat Frenzy's Dex requirement).
+
+| Socket | Jewel | Mods (poe2db range; PoB uses the middle) |
+|---|---|---|
+| Polymathy socket | Rare **Emerald** | Attack Damage (8–12%), Damage with Hits against Rare and Unique Enemies (12–18%), Attack Speed (2–4%), Critical Damage Bonus (12–18%) |
+
+The lab built the best rare Ruby, Emerald and Sapphire from single-mod gains and tested every unique jewel
+too. The Emerald won. Any 2–3 of these mods are worth socketing. A Ruby with Sword Damage and Attack Damage
+is nearly as good.
+
+A second socket (Press the Advantage, near Overwhelm) is **not** worth it at level 40. Paying for it costs
+Unexpected Finesse and attribute nodes, and the build ends up only about 1% better overall.
+
+## Flasks
+
+PoB doesn't count flask recovery in sustain or EHP, so these were chosen by the numbers below, not by PoB.
+Both are magic Gargantuan flasks (level 40). The mods are the best tiers available at item level 34–40 on poe2db.
+
+| Slot | Flask | Mods |
+|---|---|---|
+| Flask 1 | Gargantuan Life Flask (710 Life over 5 s) | **Abundant**: 56–60% increased Amount Recovered; **of the Mixologist**: 21–23% reduced Charges per use |
+| Flask 2 | Gargantuan Mana Flask (185 Mana over 2 s) | Same two mods |
+
+- **Mana flask:** about 290 Mana per drink, and about 9 drinks from a full flask (10 charges ×0.78 per use, 75 charges).
+  Cyclone runs 9 Mana/s short, so each drink buys about 30 more seconds of spinning. A full flask covers several
+  minutes, and kills refill it.
+- **Life flask:** about 1,100 Life per drink, roughly 1.5 times your whole Life pool.
+- **Avoid "increased Mana Recovered" / "increased Life Recovered"** for now. In 1.0 these mods remove 15% of
+  the recovered amount from your other pool (Life for the mana flask, Mana for the life flask), and this build
+  is short on both.
+- **No charms yet:** this build has none at level 40. Shiversting already makes you immune to Freeze, and Birth
+  of Fury blocks Flammability.
 
 ## Gear
 
 The build only fixes the two uniques. Everything else is open, in this order:
 1. **Resistances**, up to 75% before maps. This is the biggest weakness right now.
 2. Life and Armour on body armour, helmet and gloves.
-3. Mana regeneration or mana on hit, so Cyclone runs longer.
+3. Mana regeneration or mana on hit, so Cyclone runs longer without the flask.
 4. Weapon set 2 swords: any one-handed swords. They only need to let you use Gladiator's Prowess.
 
 Shiversting is a level 5 unique and Birth of Fury a level 33 unique; both are low-level and usually cheap to buy.
