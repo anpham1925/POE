@@ -89,6 +89,22 @@ shield and per 20 evasion on your body armour. The endgame body armour gives **1
 | Herald of Ice | Was in the old guide's endgame. Worth only 0.7% in PoB (the build rarely Shatters), so its 50 Spirit goes to Attrition. The gem stays in the PoB code, turned off. |
 | Banners, other heralds | Not picked: the Spirit is already used. |
 
+## Support gems drop by area level
+
+Support gems come from Uncut Support Gems, and their tier depends on the area level they drop in, not your
+character level:
+
+| Support tier | First drops at area level |
+|---|---|
+| 1 | from the start |
+| 2 | 16 |
+| 3 | 33 |
+| 4 | 45 |
+| 5 | 55 |
+
+A level 40 character (area level ~44) has tier 1–3 supports. Every support named for a leveling stage here is one
+that drops by then.
+
 ## Skill gem unlock levels
 
 A skill gem's tier equals the Uncut Skill Gem level it needs, and each gem level needs a character level.
@@ -120,8 +136,11 @@ A skill gem's tier equals the Uncut Skill Gem level it needs, and each gem level
 ### Stage 2: levels 22–40 (Acts 2–4)
 - **Loop:** Storm Wave (applies Shock) → Siphoning Strike on Shocked enemies (Power Charges) → Falling Thunder (spends them).
   On bosses, open with Frost Bomb for Exposure. When Unbound Avatar lights up, press it before Falling Thunder.
-- **Falling Thunder supports** (picked by a search over every obtainable support, +106% over the old guide's set):
-  Concentrated Area, Elemental Focus, Lightning Attunement, Elemental Armament II, Close Combat II.
+- **Falling Thunder supports**, picked by a search over the supports that drop by then (see "Support gems drop by
+  area level" below):
+  - **Levels 22–32** (tier 1–2): Concentrated Area, Heavy Projectiles I, Rapid Attacks I, Elemental Armament II, Lightning Attunement.
+  - **From area level 33** (tier 3): Rapid Attacks I → **Elemental Focus**, Heavy Projectiles I → **Heavy Projectiles II**.
+  - Close Combat II (tier 5) and Culmination II (tier 5) only drop from area level 55; they're for the endgame set.
 - **Act 3:** the first guaranteed Lesser Jeweller's Orb is in Sandswept Marsh. Use it on Falling Thunder.
 - **Level 26:** Lingering Illusion.
 
@@ -136,7 +155,7 @@ A skill gem's tier equals the Uncut Skill Gem level it needs, and each gem level
 
 | Skill | Level | Supports |
 |---|---|---|
-| Falling Thunder | 10 | Concentrated Area, Close Combat II, Elemental Focus, Elemental Armament II, Lightning Attunement |
+| Falling Thunder | 10 | Concentrated Area, Heavy Projectiles II, Elemental Focus, Elemental Armament II, Lightning Attunement |
 | Storm Wave | 10 | Magnified Area I |
 | Siphoning Strike, Killing Palm, Frost Bomb | 10 | – |
 | Herald of Thunder, Lingering Illusion, Wind Dancer | 10 | – (Spirit) |
@@ -179,16 +198,16 @@ There's no jewel socket on the level 40 tree. The first jewels come at endgame.
 
 | | Mapping | Boss |
 |---|---|---|
-| Falling Thunder DPS | 11,880 | 8,053 |
-| while Unbound | 17,410 | 11,669 |
+| Falling Thunder DPS | 11,648 | 7,895 |
+| while Unbound | 17,067 | 11,439 |
 
 - **Life** 1,120, **ES** 210, **EHP** 3,484. **Resistances** 75/75/75, Chaos 0.
 - **Attributes:** Str 47/5, Dex 66/65, Int 66/65. **Spirit** 107, 17 left.
 - PoB counts only the quest rewards a level 40 character has (no Lythara Spirit, no later Life/Mana rewards).
-- **Mana:** Falling Thunder used non-stop costs 50/s against 34/s recovered, so 25 s from full.
+- **Mana:** Falling Thunder used non-stop costs 40/s against 34/s recovered, so 63 s from full.
   - In the real loop you also use Storm Wave and Siphoning Strike, and drink the mana flask.
   - Conservative Casting and the Mana Cost Efficiency nodes are in the tree for this. They cost 3.5% damage and halved the gap.
-  - **Non-stop option:** Close Combat II → **Mana Leech** gives +25/s but −18% damage.
+  - **Non-stop option:** Heavy Projectiles II → **Mana Leech** (tier 2) gives +26/s to spare, but −13% damage.
 
 ## Endgame (level 90, maps)
 

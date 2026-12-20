@@ -146,22 +146,45 @@ Herald of Thunder at gem level 15 needs exactly 113 Dex, which the endgame gear 
 
 | Skill | Gem level | Supports |
 |---|---|---|
-| Cyclone | 10 | Hit and Run, Immolate, Deliberation |
+| Cyclone | 10 | Elemental Armament II, Immolate, Deliberation |
 | Blade Conduit | 9 | Magnified Area I |
 | Gladiator's Prowess | 9 | – |
 | Combat Frenzy | 8 | – |
 | Herald of Thunder | 8 | – |
-| Arctic Cyclone | 2 (from Shiversting) | – |
+| Arctic Cyclone | 2 (from Shiversting) | Freeze, Elemental Penetration, Embitter |
 | Flamewalker | 9 (from Birth of Fury) | – |
 
-Cyclone's supports were picked by a search over every obtainable compatible support. They replaced the
-first guess (Close Combat I, Magnified Area I, Elemental Armament I) and raised Cyclone damage by 61%.
-Immolate fits the idea: Flamewalker's ground already ignites enemies.
+Cyclone's supports were picked by a search over every support that **drops by level 40** (tier 1–3; see
+"Support gems drop by area level" below). Immolate fits the idea: Flamewalker's ground already ignites enemies.
+**Hit and Run** (tier 4) only drops from area level 45. When you have it, it replaces Elemental Armament II:
++20% Cyclone damage in PoB.
+
+**Arctic Cyclone's supports** are there for Freeze, not damage: faster Freeze means Frenzy Charges (Combat Frenzy)
+come sooner, so Gladiator's Prowess is ready more often. They were picked by a search ranking every droppable
+support on Freeze buildup per second (cold damage per hit × hits per second × Freeze buildup bonus):
+- **Freeze** (tier 2): 50% more Freeze buildup.
+- **Elemental Penetration** (tier 2): +43% in PoB. PoB counts Freeze buildup after the boss's resistance;
+  if the game uses damage before resistance, this one adds nothing and Elemental Armament II (+25%) is the swap.
+- **Embitter** (tier 2): +55% while you stand on Shocked or Ignited Ground (the ground's bonus becomes cold).
+  Off the ground it adds about nothing, so tap Arctic Cyclone on your grounds.
+All three drop from area level 16, so put them in as soon as you find them.
 
 ## Leveling plan (levels 1–40)
 
-Requirements below are from poe2db (1.0). A gem's tier sets the character level it needs:
+Requirements below are from poe2db (1.0). A **skill** gem's tier sets the character level it needs:
 tier 1 → level 1, 3 → 6, 4 → 10, 5 → 14, 7 → 22, 8 → 26, 9 → 31.
+
+**Support gems drop by area level** (the item level of the Uncut Support Gem), not by your character level:
+
+| Support tier | First drops at area level |
+|---|---|
+| 1 | from the start |
+| 2 | 16 |
+| 3 | 33 |
+| 4 | 45 |
+| 5 | 55 |
+
+So a level 40 character (area level ~44) has tier 1–3 supports. Every support named below is one you can have by then.
 Damage numbers come from Path of Building with the tree grown point by point, Shiversting as the only
 gear, and no resistances. Treat them as a comparison between skills, not as what you will see in game.
 
@@ -169,25 +192,26 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 
 | Level | Get |
 |---|---|
-| 1 | **Charged Slash** (tier 1), any sword. Supports: Elemental Armament I, Magnified Area I (tier 1) |
+| 1 | **Charged Slash** (tier 1), any sword. Supports: Heavy Projectiles I, Lightning Attunement (tier 1) |
 | Act 2 trial | **Master at Arms**: Attack Speed → **Lessons in War: Brinerot** (Conduit of the Stormy Seas, bound to weapon set 2) |
 | Act 3 trial | **Passive Points → Manifold Master** (weapon set 3; move Conduit there with a spare sword) + free **Weapon Mastery: Conviction** |
 | 5 | **Shiversting**: Arctic Cyclone (costs no mana) |
 | 10 | **Herald of Thunder** (tier 4, 30 Spirit from the King in the Mists, needs 21 Dex at gem level 1) |
-| 6 | **Immolate**, **Deliberation** supports (tier 3) |
-| 10 | **Hit and Run** support (tier 4) |
-| 22 | **Cyclone** (tier 7), which becomes the main skill |
+| Area level 16 | Tier 2 supports: **Elemental Armament II**; for Arctic Cyclone **Freeze**, **Elemental Penetration**, **Embitter** |
+| 22 | **Cyclone** (tier 7), which becomes the main skill: Elemental Armament II, Cold Attunement, Rapid Attacks I |
 | 26 | **Combat Frenzy** (tier 8, needs 48 Dex, 30 Spirit). It replaces Herald of Thunder until Ignagduk's +30 Spirit (Act 3, Azak Bog) |
 | 31 | **Blade Conduit**, **Gladiator's Prowess** (tier 9) and a pair of one-handed swords for weapon set 2 |
 | 33 | **Birth of Fury** (needs 45 Str): Flamewalker, and the full loop |
+| Area level 33 | Tier 3: **Immolate** replaces Cold Attunement, **Deliberation** replaces Rapid Attacks I |
+| Area level 45 | Tier 4: **Hit and Run** replaces Elemental Armament II (+20%) |
 
 ### Stage 1 – levels 1–21: Charged Slash + Arctic Cyclone
 
 - **Weapon:** start with any sword. At level 5, switch to **Shiversting** (cheap to buy, level 5, 9 Str, 8 Dex).
 - **Skills:**
-  - **Charged Slash** is the main attack, with Immolate and Deliberation from level 6.
+  - **Charged Slash** is the main attack, with Heavy Projectiles I and Lightning Attunement (both tier 1).
   - **Arctic Cyclone** is for running through packs. It costs no mana and builds Freeze.
-- **PoB at level 12** (12 points): Charged Slash 115 DPS, Arctic Cyclone 90 DPS. Arctic Cyclone is free and keeps you moving, so spin through trash and slash the rest.
+- **PoB at level 12** (12 points): Charged Slash 129 DPS, Arctic Cyclone 90 DPS. Arctic Cyclone is free and keeps you moving, so spin through trash and slash the rest.
 - **Passives:**
   - Points 1–5: **Attack Damage → Guts and Glory**.
   - Points 6–8: **Attack Speed**.
@@ -195,14 +219,15 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 
 ### Stage 2 – levels 22–30: Cyclone
 
-- At level 22, put **Cyclone** in with **Hit and Run, Immolate, Deliberation**. It stays the main skill from here on.
+- At level 22, put **Cyclone** in with **Elemental Armament II, Cold Attunement, Rapid Attacks I** (tier 1–2, the best that
+  drop by now). It stays the main skill from here on. At area level 33 swap in Immolate and Deliberation (see the table above).
 - **PoB at level 22** (24 points):
 
   | | Cyclone | Arctic Cyclone |
   |---|---|---|
-  | Plain | 251 DPS | 132 DPS |
-  | With Shocked and Ignited enemies, Shocked Ground counted as described under "Numbers" | 580 DPS | 232 DPS |
-- **Mana:** Cyclone runs dry after about 20 seconds from full (cost 15/s, recovery 8/s). Arctic Cyclone is the free fallback. Keep a mana flask on the belt.
+  | Plain | 252 DPS | 132 DPS |
+  | With Shocked and Ignited enemies, Shocked Ground counted as described under "Numbers" | 376 DPS | 232 DPS |
+- **Mana:** Cyclone runs dry after about 13 seconds from full (cost 18/s, recovery 7/s). Arctic Cyclone is the free fallback. Keep a mana flask on the belt.
 - **Passives:**
   - Points 13–20: **Two-Handed Damage**, attribute nodes, **Curved Weapon**.
   - Points 21–24: **Overwhelm → Colossal Weapon**.
@@ -235,16 +260,16 @@ gear, and no resistances. Treat them as a comparison between skills, not as what
 
 | | Mapping | Boss |
 |---|---|---|
-| Cyclone DPS | 1,894 | 1,597 |
-| Arctic Cyclone DPS | 503 | 383 |
+| Cyclone DPS | 1,577 | 1,309 |
+| Arctic Cyclone DPS | 603 | 631 |
 
 With the 4 ascendancy points (Attack Speed is the only one PoB adds damage for; Conduit, Arcs and Manifold
 Master's third set are not simulated).
 
 - **Life** 1,430, **Armour** 1,201, **EHP** 5,047 (only the quest rewards you have by level 40).
 - **Resistances** Fire, Cold and Lightning 75% (capped); Chaos 0%.
-- **Attributes:** Str 117/57, Dex 51/46, Int 20/5. **Spirit** 60: Combat Frenzy + Herald of Thunder, 0 left.
-- **Mana:** Cyclone costs 21/s and you recover 32/s (mostly mana regeneration from the rings and amulet), so it
+- **Attributes:** Str 117/57, Dex 51/46, Int 20/20 (Elemental Penetration needs 5 Int on Arctic Cyclone). **Spirit** 60: Combat Frenzy + Herald of Thunder, 0 left.
+- **Mana:** Cyclone costs 25/s and you recover 32/s (mostly mana regeneration from the rings and amulet), so it
   runs **non-stop**. Without the gear's mana regeneration it ran dry in about 27 seconds.
 
 Without the gear (uniques, jewel and flasks only), Cyclone did 961 mapping / 765 boss with 758 Life and
@@ -449,7 +474,7 @@ Lightning Strikes, Deadly Current and Armour and Evasion to the 4 campaign point
 | Combat Frenzy | 12 | – |
 | Herald of Thunder | 15 / 20% | – |
 | Attrition | 20 / 20% | – |
-| Arctic Cyclone | 2 (from Shiversting) | – |
+| Arctic Cyclone | 2 (from Shiversting) | Embitter, Freeze, Hit and Run |
 | Flamewalker | 9 (from Birth of Fury) | – |
 | Conduit of the Stormy Seas | from the ascendancy | – |
 
